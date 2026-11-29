@@ -14,19 +14,31 @@
   margin: 0 auto 0;
 }
 
+.nav-link {
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  background-color: #00382e;
+  color: #f09700;
+  border-radius: 4px;
+}
+
 /* Hero Section */
 .hero-container {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 40px; /* Adds space between the hero text and the hero image */
+  gap: 40px;
   margin-top: 50px;
 }
 
 .label-circle {
   width: 12px;
   height: 12px;
-  background-color: #f09700;
+  background-color: #fff;
   border-radius: 50%;
 }
 
@@ -113,7 +125,7 @@ h1 {
   border-radius: 12px;
 }
 
-/* About Section */
+/* Mission Section */
 .mission-section {
   padding: 60px 20px;
   background-color: #dbf5ff;
@@ -142,10 +154,10 @@ h1 {
 }
 
 .mission-content {
-  display: grid; /* Uses CSS Grid for layout */
-  grid-template-columns: repeat(2, 1fr); /* Creates two equal-width columns */
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   margin-top: 40px;
-  gap: 40px; /* Adds space between the two columns */
+  gap: 40px;
 }
 
 .mission-block-one {
@@ -153,9 +165,9 @@ h1 {
   flex-direction: column;
   gap: 6px;
   padding: 30px;
-  background-color: #ffffff; /* Adds a white background to the about block */
-  border-radius: 30px; /* Adds rounded corners to the about block */
-  max-width: fit-content; /* Ensures the block only takes up as much space as its content */
+  background-color: #ffffff;
+  max-width: fit-content;
+  border-radius: 30px;
 }
 
 .mission-paragraph-bold {
@@ -189,8 +201,8 @@ h1 {
   font-size: 16px;
   color: #344a50;
   line-height: 1.5;
-  font-style: italic; /* Makes the mission statement paragraph italicized */
-  font-weight: bold; /* Makes the mission statement paragraph bold */
+  font-style: italic;
+  font-weight: bold;
 }
 
 .mission-svg {
@@ -206,8 +218,7 @@ h1 {
   gap: 20px;
   padding: 40px;
   background-color: #00382e;
-  border-radius: 30px; /* Adds rounded corners to the about block */
-  max-width: fit-content; /* Ensures the block only takes up as much space as its content */
+  border-radius: 30px;
 }
 
 .mission-star-svg {
@@ -215,15 +226,15 @@ h1 {
   height: 54px;
   margin-right: 8px;
   color: #865300;
-  padding: 4px; /* Adds some padding around the star SVG */
-  background-color: #f29900; /* Adds a background color to the star SVG */
-  border-radius: 12px; /* Makes the background of the star SVG circular */
+  padding: 4px;
+  background-color: #f29900;
+  border-radius: 12px;
 }
 
 .mission-heading-secondary {
   font-size: 34px;
   color: #fff;
-  max-width: fit-content; /* Ensures the heading only takes up as much space as its content */
+  max-width: fit-content;
 }
 
 .mission-paragraph-two {
@@ -234,7 +245,7 @@ h1 {
 
 /* About Section */
 .about-section {
-  padding: 60px 20px; /* Adds padding to the top and bottom of the about section */
+  padding: 60px 20px;
   background-color: #f0fbfd;
 }
 
@@ -246,20 +257,20 @@ h1 {
 }
 
 .about-heading-left {
-  max-width: fit-content; /* Ensures the heading only takes up as much space as its content */
+  max-width: fit-content;
 }
 
 .about-heading-right {
-  max-width: fit-content; /* Ensures the blockquote only takes up as much space as its content */
+  max-width: fit-content;
 }
 
 .about-heading-right-blockquote {
   font-size: 16px;
   color: #000000;
-  font-style: italic; /* Makes the blockquote italicized */
+  font-style: italic;
   background-color: #ffddb9;
-  padding: 10px; /* Adds padding inside the blockquote */
-  border-radius: 12px; /* Adds rounded corners to the blockquote */
+  padding: 10px;
+  border-radius: 12px;
 }
 
 .about-content {
@@ -283,15 +294,19 @@ h3 {
 .about-content-left {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 16px;
   padding: 24px;
   background-color: #fff;
   border-radius: 30px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
+.about-content-left-heading {
+  margin-top: 20px;
+}
+
 .experience-items {
-  margin-top: 20px; /* Adds space above the experience items */
+  margin-top: 20px;
 }
 
 ul {
@@ -300,8 +315,30 @@ ul {
 }
 
 li {
-  padding: 12px; /* Adds vertical padding to each list item */
-  border-radius: 12px; /* Adds rounded corners to each list item */
-  background-color: #dbf5ff; /* Adds a background color to each list item */
-  margin-bottom: 8px; /* Adds space below each list item */
+  padding: 14px;
+  border-radius: 12px;
+  background-color: #dbf5ff;
+  margin-bottom: 8px;
+}
+
+.expertise-item {
+  background-color: #eaf7fa;
+}
+
+.about-content-right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-height: fit-content;
+}
+
+.about-content-right-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
 }
