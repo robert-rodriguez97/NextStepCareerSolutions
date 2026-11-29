@@ -337,6 +337,12 @@ li {
   border-radius: 8px;
 }
 
+.about-right-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
 .about-content-right {
   display: flex;
   flex-direction: column;
@@ -353,4 +359,21 @@ li {
   justify-content: space-between;
   align-items: center;
   margin-top: 20px;
+}
+
+.about-quoteblock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #00382e, #296862);
+  padding: 26px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.about-quoteblock-text {
+  font-size: 20px;
+  color: #ffffff;
+  font-style: italic;
+  padding: 20px;
 }
