@@ -322,7 +322,19 @@ li {
 }
 
 .expertise-item {
+  display: flex;
+  align-items: center;
   background-color: #eaf7fa;
+}
+
+.expertise-svg {
+  width: 34px;
+  height: 34px;
+  margin-right: 8px;
+  color: #fff;
+  background-color: #00382e;
+  padding: 6px;
+  border-radius: 8px;
 }
 
 .about-content-right {
