@@ -131,13 +131,6 @@ h1 {
   background-color: #dbf5ff;
 }
 
-.mission-heading-container {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  max-width: 800px;
-}
-
 .mission-span {
   display: block;
   font-size: 14px;
@@ -146,7 +139,7 @@ h1 {
   text-transform: uppercase;
 }
 
-.mission-heading {
+.section-heading {
   font-size: 40px;
   font-weight: bold;
   color: #00382e;
@@ -376,4 +369,16 @@ li {
   color: #ffffff;
   font-style: italic;
   padding: 20px;
+}
+
+/* Services Section */
+.services-section {
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.section-heading-container {
+  display: flex;
+  flex-direction: column;
+  margin-top: 40px;
 }

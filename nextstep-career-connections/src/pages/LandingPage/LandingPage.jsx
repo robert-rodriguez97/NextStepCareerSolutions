@@ -42,9 +42,9 @@ export default function LandingPage() {
         </div>
       </div>
       <section className="mission-section">
-        <div className="mission-heading-container">
+        <div className="section-heading-container">
           <span className="mission-span">Our Foundation & Purpose</span>
-          <h2 className="mission-heading">
+          <h2 className="section-heading">
             Empowering Your Pathway to
             <br /> Sustainable Success
           </h2>
@@ -128,7 +128,7 @@ export default function LandingPage() {
         <div className="about-heading-container">
           <div className="about-heading-left">
             <span className="mission-span">Professional Leadership</span>
-            <h2 className="mission-heading">
+            <h2 className="section-heading">
               About Us/Professional
               <br /> Background
             </h2>
@@ -333,6 +333,17 @@ export default function LandingPage() {
               </blockquote>
             </div>
           </div>
+        </div>
+      </section>
+      <section className="services-section">
+        <div className="section-heading-container">
+          <span className="mission-span">Targeted Solutions</span>
+          <h2 className="section-heading">Services Offered</h2>
+          <p className="section-subheading">
+            Comprehensive, career-focused sessions tailored to you individual
+            history, industry targets, and
+            <br /> career aspirations.
+          </p>
         </div>
       </section>
     </div>
