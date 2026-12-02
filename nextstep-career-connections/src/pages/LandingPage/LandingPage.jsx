@@ -378,7 +378,7 @@ export default function LandingPage() {
             />
             <ServiceCard
               time="60 min"
-              price="$50"
+              price="$45"
               svg={
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -395,9 +395,37 @@ export default function LandingPage() {
                   />
                 </svg>
               }
-              quote='"Enhance your resume to stand out in competitive job markets."'
-              title="Advanced Resume Writing"
-              description="Our Advanced Resume Writing service is designed for professionals looking to elevate their resumes. We focus on showcasing your achievements, skills, and experience in a compelling way to attract potential employers and advance your career."
+              quote='"Present your experience with confidence and professionalism."'
+              title="Professional Resume Development"
+              description="Take your resume to the next level with a professionally developed resume
+              tailored to your career goals. We focus on presenting your experience, accomplishments, 
+              transferable skills, and qualifications in a polished format. your resume will be
+              structured for readability and designed with applicant tracking systems (ATS) in mind."
+            />
+            <ServiceCard
+              time="75 min"
+              price="$60"
+              svg={
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  className="size-6 expertise-svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6l4 2"
+                  />
+                </svg>
+              }
+              quote='"Make a strong first impression with a complete application package."'
+              title="Professional Resume & Cover Letter"
+              description="Get a professionally written resume and a customized cover letter designed to complement
+              your career goals. This service helps you communicate your qualifications, highlight
+              relevant experience, and introduce yourself to potential employers with confidence."
             />
           </div>
         </div>
