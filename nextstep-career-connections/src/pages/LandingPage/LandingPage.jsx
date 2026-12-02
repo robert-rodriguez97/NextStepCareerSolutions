@@ -427,6 +427,115 @@ export default function LandingPage() {
               your career goals. This service helps you communicate your qualifications, highlight
               relevant experience, and introduce yourself to potential employers with confidence."
             />
+            <ServiceCard
+              time="45 min"
+              price="$20"
+              svg={
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  className="size-6 expertise-svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6l4 2"
+                  />
+                </svg>
+              }
+              quote='"Keep your resume current, polished, and ready for new opportunities."'
+              title="Resume Updated & Revision"
+              description="Already have a resume? We can help refresh and improve it by
+              incorporating recent employment, new skills, certifications, accomplishments,
+              and updated contact information. We will also review formatting,
+              organization, and wording to ensure your resume presents your 
+              qualifications professionally."
+            />
+            <ServiceCard
+              time="45 min"
+              price="$35"
+              svg={
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  className="size-6 expertise-svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6l4 2"
+                  />
+                </svg>
+              }
+              quote='"Find opportunities that align with your skills and career goals."'
+              title="Personalized Job Search Assistance"
+              description="Receive personalized guidance to help you navigate the job
+              search process. We will discuss your employment goals, identify suitable
+              job opportunities, explore job search platforms, and review strategies
+              for submitting applications and following up with employers. Leave with
+              practical next steps to move your job search forward."
+            />
+            <ServiceCard
+              time="60 min"
+              price="$45"
+              svg={
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  className="size-6 expertise-svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6l4 2"
+                  />
+                </svg>
+              }
+              quote='"Prepare with confidence. Interview with purpose."'
+              title="Interview Preparation & Practice"
+              description="Get ready to make a positive impression during
+              your next job interview. This session includes guidance on
+              common interview questions, professional communication,
+              answering behavioral questions, presenting, your strengths,
+              and interview etiquette. Practice your responses and receive
+              feedback to help you feel more prepared and confident."
+            />
+            <ServiceCard
+              time="60 min"
+              price="$50"
+              svg={
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  className="size-6 expertise-svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6l4 2"
+                  />
+                </svg>
+              }
+              quote='"Turn your career goals into a plan of action."'
+              title="Career Coaching & Guidance"
+              description="Explore your career interests, identify your
+              strengths, and develop a plan to move toward your professional
+              goals. This personalized session helps you evaluate career options,
+              recognize transferable skills, identify areas for growth, and 
+              establish realistic employment or career advancement goals."
+            />
           </div>
         </div>
       </section>
