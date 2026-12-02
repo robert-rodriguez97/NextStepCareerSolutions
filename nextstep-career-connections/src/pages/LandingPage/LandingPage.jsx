@@ -1,4 +1,5 @@
 import Navbar from "../../components/Navbar.jsx";
+import ServiceCard from "../../components/ServiceCard.jsx";
 import "./landingpage.css";
 
 export default function LandingPage() {
@@ -344,6 +345,38 @@ export default function LandingPage() {
             history, industry targets, and
             <br /> career aspirations.
           </p>
+        </div>
+        <div className="services-content">
+          <div className="service-card-grid">
+            <ServiceCard
+              time="45 min"
+              price="$35"
+              svg={
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  className="size-6 expertise-svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6l4 2"
+                  />
+                </svg>
+              }
+              quote='"Start your job search with a resume that gets you noticed."'
+              title="Basic Resume Writing"
+              description="Need a resume but don't know where to start?
+              Our Basic Resume Writing service helps you create a clear, organized,
+              and professional resume that highlights your work history, education, 
+              skills, and qualifications. Ideal for entry-level job seekers or 
+              individuals looking for a straightforward resume to begin their
+              job search."
+            />
+          </div>
         </div>
       </section>
     </div>

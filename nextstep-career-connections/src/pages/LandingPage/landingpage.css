@@ -382,3 +382,58 @@ li {
   flex-direction: column;
   margin-top: 40px;
 }
+
+.service-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  margin-top: 12px;
+}
+
+.time-and-price {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+}
+
+.service-card-time {
+  padding: 6px 20px;
+  background-color: #ffddb9;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.service-card-price {
+  padding: 6px 16px;
+  background-color: #001f27;
+  border-radius: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.service-card-quote {
+  font-style: italic;
+  color: #865300;
+}
+
+.card-heading {
+  display: flex;
+  flex-direction: column;
+}
