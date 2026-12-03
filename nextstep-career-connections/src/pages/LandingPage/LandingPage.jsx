@@ -510,6 +510,7 @@ export default function LandingPage() {
               feedback to help you feel more prepared and confident."
             />
             <ServiceCard
+              className="item-seven"
               time="60 min"
               price="$50"
               svg={

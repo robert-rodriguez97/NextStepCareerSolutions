@@ -1,6 +1,14 @@
-function ServiceCard({ time, price, svg, quote, title, description }) {
+function ServiceCard({
+  time,
+  price,
+  svg,
+  quote,
+  title,
+  description,
+  className,
+}) {
   return (
-    <div className="service-card">
+    <div className={`service-card ${className ? className : ""}`}>
       <div className="card-items">
         <div className="time-and-price">
           <p className="service-card-time">{time}</p>
