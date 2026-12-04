@@ -1,5 +1,6 @@
 import Navbar from "../../components/Navbar.jsx";
 import ServiceCard from "../../components/ServiceCard.jsx";
+import PackageCard from "../../components/PackageCard.jsx";
 import "./landingpage.css";
 
 export default function LandingPage() {
@@ -538,6 +539,69 @@ export default function LandingPage() {
               establish realistic employment or career advancement goals."
             />
           </div>
+        </div>
+      </section>
+      <section className="packages-section">
+        <div className="section-heading-container packages-heading">
+          <span className="mission-span">All-In-One Bundles</span>
+          <h2 className="section-heading">Comprehensive Career Packages</h2>
+          <p className="section-subheading txt-center">
+            Curated multi-session bundles designed to provide total readiness,
+            comprehensive collateral, and
+            <br /> high-impact momentum.
+          </p>
+        </div>
+        <div className="packages-content">
+          <PackageCard
+            className="item-one"
+            tab="Foundation Bundle"
+            svg={
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                className="size-6 expertise-svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 6v6l4 2"
+                />
+              </svg>
+            }
+            quote='"Everything you need to take your next step toward employment."'
+            title="Complete Career Package"
+            description="Get prepared for your next employment opportunity with ourcomprehensive Job Ready Package.
+            This service combines essential career tools and personalized guidance to help you present yourself
+            professionally and approach your job search with confidence."
+          />
+          <PackageCard
+            className="item-two"
+            tab="Most Popular"
+            svg={
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                className="size-6 expertise-svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 6v6l4 2"
+                />
+              </svg>
+            }
+            quote='"Strengthen your application, prepare for interviews, and move forward with confidence."'
+            title="Career Boost Package"
+            description="Take your job search to the next level with our Career Boost Package. Designed for 
+            individuals who are actively seeking employment or looking to advance their careers, this
+            package provides professional application materials and practical job search preparation."
+          />
         </div>
       </section>
     </div>
