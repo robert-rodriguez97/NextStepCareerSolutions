@@ -6,6 +6,8 @@ function PackageCard({
   title,
   description,
   listItems,
+  footerHeading,
+  footerText,
 }) {
   return (
     <div className={`package-card ${className}`}>
@@ -46,6 +48,10 @@ function PackageCard({
             ))}
         </ul>
       </div>
+      <footer className="service-card-footer-container">
+        <h5 className="service-card-footer-heading">{footerHeading}</h5>
+        <p className="service-card-footer-text">{footerText}</p>
+      </footer>
     </div>
   );
 }

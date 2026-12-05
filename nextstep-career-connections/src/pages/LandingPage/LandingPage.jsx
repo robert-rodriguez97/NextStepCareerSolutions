@@ -582,6 +582,9 @@ export default function LandingPage() {
               "Resume Consultation",
               "Personalized Career Coaching",
             ]}
+            footerHeading="Ideal For:"
+            footerText="Individuals entering the workforce, returning
+            to employment, or preparing for a new career opportunity."
           />
           <PackageCard
             className="item-two"
@@ -613,6 +616,9 @@ export default function LandingPage() {
               "Interview preparation",
               "Personalized Job Search Action Plan",
             ]}
+            footerHeading="Key Takeaway:"
+            footerText="Walk away with the tools, preparation, and 
+            direction needed to pursue your next employment opportunity."
           />
         </div>
       </section>
