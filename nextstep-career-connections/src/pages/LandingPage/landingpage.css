@@ -307,7 +307,7 @@ ul {
   padding-left: 1rem; /* Adds left padding to the list */
 }
 
-li {
+.exp-list-item {
   padding: 14px;
   border-radius: 12px;
   background-color: #dbf5ff;
@@ -318,6 +318,9 @@ li {
   display: flex;
   align-items: center;
   background-color: #eaf7fa;
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 8px;
 }
 
 .expertise-svg {
@@ -476,7 +479,7 @@ li {
 .package-card {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 20px;
   padding: 40px;
   background-color: #fff;
   border-radius: 30px;
@@ -503,10 +506,33 @@ li {
 
 .package-card-quote {
   font-style: italic;
-  color: #865300;
+  color: #f09700;
+  font-weight: bold;
 }
 
 .package-card-description {
   font-size: 16px;
   line-height: 1.5;
+}
+
+.package-list-item {
+  padding: 14px;
+  border-radius: 12px;
+}
+
+.item-two {
+  background: linear-gradient(
+    30deg,
+    #00382e,
+    #00382e,
+    #00382e,
+    #005f4e
+  ) !important;
+}
+
+.item-two h3 {
+  color: #fff;
+}
+.item-two .package-card-description {
+  color: #79b7a6;
 }

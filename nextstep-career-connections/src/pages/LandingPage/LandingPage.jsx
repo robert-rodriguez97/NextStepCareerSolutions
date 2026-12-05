@@ -167,12 +167,12 @@ export default function LandingPage() {
               <h3>Professional Experience Includes:</h3>
               <div className="experience-items">
                 <ul>
-                  <li>Resume development</li>
-                  <li>Job search assistance</li>
-                  <li>Interview preparation</li>
-                  <li>Career guidance</li>
-                  <li>Job readiness training</li>
-                  <li>
+                  <li className="exp-list-item">Resume development</li>
+                  <li className="exp-list-item">Job search assistance</li>
+                  <li className="exp-list-item">Interview preparation</li>
+                  <li className="exp-list-item">Career guidance</li>
+                  <li className="exp-list-item">Job readiness training</li>
+                  <li className="exp-list-item">
                     Connecting individuals with employment, education, and
                     vocational training opportunities
                   </li>
@@ -571,11 +571,17 @@ export default function LandingPage() {
                 />
               </svg>
             }
-            quote='"Everything you need to take your next step toward employment."'
+            quote='"Everything you need to take your next step toward employment. Start strong and stay prepared."'
             title="Complete Career Package"
             description="Get prepared for your next employment opportunity with ourcomprehensive Job Ready Package.
             This service combines essential career tools and personalized guidance to help you present yourself
             professionally and approach your job search with confidence."
+            listItems={[
+              "Professional Resume Development",
+              "Customized Cover Letter",
+              "Resume Consultation",
+              "Personalized Career Coaching",
+            ]}
           />
           <PackageCard
             className="item-two"
@@ -601,6 +607,12 @@ export default function LandingPage() {
             description="Take your job search to the next level with our Career Boost Package. Designed for 
             individuals who are actively seeking employment or looking to advance their careers, this
             package provides professional application materials and practical job search preparation."
+            listItems={[
+              "Professional Resume Development",
+              "Customized Cover Letter",
+              "Interview preparation",
+              "Personalized Job Search Action Plan",
+            ]}
           />
         </div>
       </section>

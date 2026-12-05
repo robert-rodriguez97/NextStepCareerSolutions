@@ -1,4 +1,12 @@
-function PackageCard({ className, tab, svg, quote, title, description }) {
+function PackageCard({
+  className,
+  tab,
+  svg,
+  quote,
+  title,
+  description,
+  listItems,
+}) {
   return (
     <div className={`package-card ${className}`}>
       <div className="package-card-items">
@@ -11,6 +19,17 @@ function PackageCard({ className, tab, svg, quote, title, description }) {
       </div>
       <div className="package-card-description">
         <p>{description}</p>
+      </div>
+      <div className="list-items-container">
+        <h4>What's Included</h4>
+        <ul>
+          {listItems &&
+            listItems.map((item, index) => (
+              <li className="package-list-item" key={index}>
+                {item}
+              </li>
+            ))}
+        </ul>
       </div>
     </div>
   );
