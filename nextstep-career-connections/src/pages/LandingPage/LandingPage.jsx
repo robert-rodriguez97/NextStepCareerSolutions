@@ -1,6 +1,7 @@
 import Navbar from "../../components/Navbar.jsx";
 import ServiceCard from "../../components/ServiceCard.jsx";
 import PackageCard from "../../components/PackageCard.jsx";
+import PaymentCard from "../../components/PaymentCard.jsx";
 import "./landingpage.css";
 
 export default function LandingPage() {
@@ -620,6 +621,99 @@ export default function LandingPage() {
             footerText="Walk away with the tools, preparation, and 
             direction needed to pursue your next employment opportunity."
           />
+        </div>
+        <div className="payments-container">
+          <div className="payments-heading">
+            <div className="span-container">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                className="size-6 expertise-svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 6v6l4 2"
+                />
+              </svg>
+              <span className="mission-span">Payment Options</span>
+            </div>
+            <h2 className="section-heading">
+              Convenient & Secure Payment Methods
+            </h2>
+            <p className="section-subheading">
+              We accept direct digital payment methods to make your experience
+              seamless and secure.
+            </p>
+          </div>
+          <div className="payment-cards-grid">
+            <PaymentCard
+              icon={
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  className="size-6 expertise-svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6l4 2"
+                  />
+                </svg>
+              }
+              title="Zelle"
+              description="Send payment via Zelle"
+              text="321-424-0017"
+            />
+            <PaymentCard
+              icon={
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  className="size-6 expertise-svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6l4 2"
+                  />
+                </svg>
+              }
+              title="Apple Pay"
+              description="Quick pay via Apple Pay"
+              text="321-424-0017"
+            />
+            <PaymentCard
+              icon={
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  className="size-6 expertise-svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6l4 2"
+                  />
+                </svg>
+              }
+              title="Cash App"
+              description="Pay directly via Cash App"
+              text="$NelixsaColon"
+            />
+          </div>
         </div>
       </section>
     </div>
