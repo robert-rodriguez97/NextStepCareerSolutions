@@ -516,8 +516,12 @@ ul {
 }
 
 .package-list-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   padding: 14px;
   border-radius: 12px;
+  font-size: 20px;
 }
 
 .item-two {
@@ -535,4 +539,24 @@ ul {
 }
 .item-two .package-card-description {
   color: #79b7a6;
+}
+
+.item-two h4,
+.item-two li {
+  color: #fff;
+}
+
+h4 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.check-svg {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #29695b;
+  padding: 4px;
+  color: #94d3c1;
 }

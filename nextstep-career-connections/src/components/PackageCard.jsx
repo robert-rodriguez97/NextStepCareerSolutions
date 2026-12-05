@@ -14,7 +14,7 @@ function PackageCard({
         <div className="package-card-svg">{svg}</div>
       </div>
       <div className="package-card-heading">
-        <h3 className="package-card-title">{title}</h3>
+        <h3 className="package-card-title ">{title}</h3>
         <p className="package-card-quote">{quote}</p>
       </div>
       <div className="package-card-description">
@@ -26,6 +26,21 @@ function PackageCard({
           {listItems &&
             listItems.map((item, index) => (
               <li className="package-list-item" key={index}>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  strokeWidth="1.5"
+                  stroke="currentColor"
+                  className="size-6 check-svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="m4.5 12.75 6 6 9-13.5"
+                  />
+                </svg>
+
                 {item}
               </li>
             ))}
