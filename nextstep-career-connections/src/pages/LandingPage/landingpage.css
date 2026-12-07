@@ -689,3 +689,57 @@ h4 {
   font-size: 16px;
   font-weight: bold;
 }
+
+/* Connections Section */
+.connections-section {
+  padding: 60px 20px;
+  background-color: #f0fbfd;
+}
+
+.connections-heading {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.connections-heading-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 40px;
+}
+
+.connections-content {
+  margin-top: 40px;
+}
+
+.communication-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: fit-content;
+}
+
+.communication-card-heading-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.communication-card-heading-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.communication-card-heading {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+.communication-card-sub {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 0;
+}

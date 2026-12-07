@@ -735,6 +735,47 @@ export default function LandingPage() {
           </div>
         </div>
       </section>
+      <section className="connections-section">
+        <div className="connections-heading-wrapper">
+          <span className="mission-span">Get In Touch</span>
+          <h2 className="connections-heading">Our Connections</h2>
+          <p className="connections-description">
+            Take your next step today. Reach out directly or submit your inquiry
+            to schedule a consultation.
+          </p>
+        </div>
+        <div className="connections-content">
+          <div className="connections-container-one">
+            <div className="communication-card">
+              <div className="communication-card-heading-container">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  className="size-6 expertise-svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M12 6v6l4 2"
+                  />
+                </svg>
+                <div className="communication-card-heading-text">
+                  <h4 className="communication-card-heading">
+                    {" "}
+                    Direct Communication
+                  </h4>
+                  <p className="communication-card-sub">
+                    Nelixsa Colon, Career Consultant
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
