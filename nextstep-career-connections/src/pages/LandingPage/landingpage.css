@@ -705,7 +705,6 @@ h4 {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 6px;
   margin-top: 40px;
 }
 
@@ -715,16 +714,17 @@ h4 {
 
 .communication-card {
   background-color: #fff;
-  padding: 20px;
+  padding: 30px;
   border-radius: 20px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  max-width: fit-content;
+  max-width: 500px;
 }
 
 .communication-card-heading-container {
   display: flex;
   align-items: center;
   gap: 12px;
+  margin-bottom: 16px;
 }
 
 .communication-card-heading-text {
@@ -733,13 +733,33 @@ h4 {
 }
 
 .communication-card-heading {
-  font-size: 20px;
+  font-size: 22px;
   font-weight: bold;
   margin-bottom: 0;
 }
 
 .communication-card-sub {
   font-size: 16px;
-  color: #333;
+  color: #a86900;
   margin-bottom: 0;
+}
+
+.communication-items-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.communication-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background-color: #cdebf5;
+  border-radius: 12px;
+}
+
+.communication-item-text-line {
+  margin-bottom: 0;
+  text-transform: uppercase;
 }

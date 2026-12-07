@@ -738,8 +738,8 @@ export default function LandingPage() {
       <section className="connections-section">
         <div className="connections-heading-wrapper">
           <span className="mission-span">Get In Touch</span>
-          <h2 className="connections-heading">Our Connections</h2>
-          <p className="connections-description">
+          <h2 className="section-heading">Our Connections</h2>
+          <p className="section-subheading">
             Take your next step today. Reach out directly or submit your inquiry
             to schedule a consultation.
           </p>
@@ -770,6 +770,102 @@ export default function LandingPage() {
                   <p className="communication-card-sub">
                     Nelixsa Colon, Career Consultant
                   </p>
+                </div>
+              </div>
+              <div className="communication-items-container">
+                <div className="communication-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    className="size-6 expertise-svg"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M12 6v6l4 2"
+                    />
+                  </svg>
+                  <div className="communication-item-text">
+                    <p className="communication-item-text-line">
+                      Email: nelixsa@example.com
+                    </p>
+                    <p className="communication-item-text-line">
+                      Phone: (123) 456-7890
+                    </p>
+                  </div>
+                </div>
+                <div className="communication-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    className="size-6 expertise-svg"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M12 6v6l4 2"
+                    />
+                  </svg>
+                  <div className="communication-item-text">
+                    <p className="communication-item-text-line">
+                      Email: nelixsa@example.com
+                    </p>
+                    <p className="communication-item-text-line">
+                      Phone: (123) 456-7890
+                    </p>
+                  </div>
+                </div>
+                <div className="communication-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    className="size-6 expertise-svg"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M12 6v6l4 2"
+                    />
+                  </svg>
+                  <div className="communication-item-text">
+                    <p className="communication-item-text-line">Direct Phone</p>
+                    <p className="communication-item-text-line">
+                      Phone: (123) 456-7890
+                    </p>
+                  </div>
+                </div>
+                <div className="communication-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    className="size-6 expertise-svg"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M12 6v6l4 2"
+                    />
+                  </svg>
+                  <div className="communication-item-text">
+                    <p className="communication-item-text-line">
+                      Email: nelixsa@example.com
+                    </p>
+                    <p className="communication-item-text-line">
+                      Phone: (123) 456-7890
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
