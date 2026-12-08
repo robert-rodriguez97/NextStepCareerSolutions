@@ -789,57 +789,9 @@ export default function LandingPage() {
                     />
                   </svg>
                   <div className="communication-item-text">
-                    <p className="communication-item-text-line">
-                      Email: nelixsa@example.com
-                    </p>
-                    <p className="communication-item-text-line">
-                      Phone: (123) 456-7890
-                    </p>
-                  </div>
-                </div>
-                <div className="communication-item">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke-width="1.5"
-                    stroke="currentColor"
-                    className="size-6 expertise-svg"
-                  >
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M12 6v6l4 2"
-                    />
-                  </svg>
-                  <div className="communication-item-text">
-                    <p className="communication-item-text-line">
-                      Email: nelixsa@example.com
-                    </p>
-                    <p className="communication-item-text-line">
-                      Phone: (123) 456-7890
-                    </p>
-                  </div>
-                </div>
-                <div className="communication-item">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke-width="1.5"
-                    stroke="currentColor"
-                    className="size-6 expertise-svg"
-                  >
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M12 6v6l4 2"
-                    />
-                  </svg>
-                  <div className="communication-item-text">
                     <p className="communication-item-text-line">Direct Phone</p>
-                    <p className="communication-item-text-line">
-                      Phone: (123) 456-7890
+                    <p className="communication-item-text-line-secondary">
+                      Phone: 321-424-0017
                     </p>
                   </div>
                 </div>
@@ -860,13 +812,82 @@ export default function LandingPage() {
                   </svg>
                   <div className="communication-item-text">
                     <p className="communication-item-text-line">
-                      Email: nelixsa@example.com
+                      Offical Email
                     </p>
-                    <p className="communication-item-text-line">
-                      Phone: (123) 456-7890
+                    <p className="communication-item-text-line-secondary">
+                      Nextstepcolon@gmail.com
                     </p>
                   </div>
                 </div>
+                <div className="communication-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    className="size-6 expertise-svg"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M12 6v6l4 2"
+                    />
+                  </svg>
+                  <div className="communication-item-text">
+                    <p className="communication-item-text-line">Instagram</p>
+                    <p className="communication-item-text-line-secondary">
+                      @nellynel_7
+                    </p>
+                  </div>
+                </div>
+                <div className="communication-item">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke-width="1.5"
+                    stroke="currentColor"
+                    className="size-6 expertise-svg"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M12 6v6l4 2"
+                    />
+                  </svg>
+                  <div className="communication-item-text">
+                    <p className="communication-item-text-line">Linktree Hub</p>
+                    <p className="communication-item-text-line-secondary">
+                      linktr.ee/nextstepcolon
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="connections-label-container">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                className="size-6 expertise-svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M12 6v6l4 2"
+                />
+              </svg>
+              <div className="connections-label-text">
+                <p className="connections-label-text-line">
+                  Flexible Consultations
+                </p>
+                <p className="connections-label-text-line-secondary">
+                  Virtual & structured appointments available to accommodate
+                  your work hours.
+                </p>
               </div>
             </div>
           </div>
