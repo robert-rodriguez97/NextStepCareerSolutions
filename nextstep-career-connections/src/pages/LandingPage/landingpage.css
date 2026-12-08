@@ -709,7 +709,10 @@ h4 {
 }
 
 .connections-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
   margin-top: 40px;
+  justify-content: space-between;
 }
 
 .communication-card {
@@ -796,4 +799,31 @@ h4 {
 .connections-label-text-line-secondary {
   margin-bottom: 0;
   color: #000;
+}
+
+.consultation-form-card {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+}
+
+.consultation-form-heading {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.consultation-label-one {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+
+.consultaion-label-two {
+  font-size: 16px;
+  color: #a86900;
+  margin-bottom: 0;
 }

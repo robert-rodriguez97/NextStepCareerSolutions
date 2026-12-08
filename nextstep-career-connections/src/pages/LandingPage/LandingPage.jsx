@@ -891,6 +891,24 @@ export default function LandingPage() {
               </div>
             </div>
           </div>
+          <div className="connections-container-two">
+            <div className="consultation-form-card">
+              <div className="consultation-form-heading">
+                <label
+                  htmlFor="consultation-form"
+                  className="consultation-label-one"
+                >
+                  Online Intake & Booking
+                </label>
+                <label
+                  htmlFor="consultation-form"
+                  className="consultaion-label-two"
+                >
+                  Confidential & Secure
+                </label>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
     </div>
