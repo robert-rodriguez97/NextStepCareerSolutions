@@ -907,6 +907,22 @@ export default function LandingPage() {
                   Confidential & Secure
                 </label>
               </div>
+              <div className="consultation-card-text">
+                <h4 className="consultation-card-heading">
+                  Start with Our Consultation Form
+                </h4>
+                <p className="consultation-card-description">
+                  Ready to take your next career step? Complete our quick Google
+                  Form intake questionnaire to share your goals and schedule
+                  your personalized consultation.
+                </p>
+              </div>
+              <a href="#" className="consultation-card-button">
+                Book a Consultation
+              </a>
+              <label htmlFor="consultation-form" className="label-small">
+                Opens securely via Google Forms in a new tab.
+              </label>
             </div>
           </div>
         </div>
