@@ -2,6 +2,7 @@ import Navbar from "../../components/Navbar.jsx";
 import ServiceCard from "../../components/ServiceCard.jsx";
 import PackageCard from "../../components/PackageCard.jsx";
 import PaymentCard from "../../components/PaymentCard.jsx";
+import { Footer } from "../../components/Footer.jsx";
 import "./landingpage.css";
 
 export default function LandingPage() {
@@ -927,6 +928,7 @@ export default function LandingPage() {
           </div>
         </div>
       </section>
+      <Footer />
     </div>
   );
 }

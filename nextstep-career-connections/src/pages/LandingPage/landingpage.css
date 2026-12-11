@@ -867,3 +867,44 @@ h4 {
   display: block;
   text-align: center;
 }
+
+/* Footer Styles */
+.footer-section {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background-color: #f8f8f8;
+  padding: 20px;
+}
+
+.footer-wrapper {
+  margin: 40px;
+}
+
+.footer-container-one {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-heading-one-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-heading-one-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-heading-one {
+  font-size: 22px;
+  margin: 0;
+  color: #00382e;
+}
+
+.footer-small-heading-one {
+  margin: 0;
+  color: #d87c00;
+  text-transform: uppercase;
+}
