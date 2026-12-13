@@ -32,7 +32,7 @@
   justify-content: space-between;
   align-items: center;
   gap: 40px;
-  margin-top: 50px;
+  margin: 50px 0;
 }
 
 .label-circle {
@@ -123,6 +123,13 @@ h1 {
   max-width: 100%;
   height: auto;
   border-radius: 12px;
+}
+
+.hero-label-large {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+  flex-direction: row;
 }
 
 /* Mission Section */
@@ -909,3 +916,47 @@ h4 {
   color: #d87c00;
   text-transform: uppercase;
 }
+
+.footer-container-two {
+  margin: auto;
+}
+
+.gold-svg {
+  width: 24px;
+  height: 24px;
+  color: #d87c00;
+  margin-right: 8px;
+}
+
+.footer-container-two-listitems li {
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+/*
+.footer-container-two-listitems li::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background-color: #f09700;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.footer-container-two-listitems li:hover::after,
+.footer-container-two-listitems li:focus-within::after {
+  transform: scaleX(1);
+}
+
+.footer-container-two-listitems a {
+  text-decoration: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-container-two-listitems li::after {
+    transition: none;
+  }
+} */

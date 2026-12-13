@@ -40,6 +40,26 @@ export default function LandingPage() {
             <button className="hero-btn-primary">Explore Services</button>
             <button className="hero-btn-secondary">Contact Us</button>
           </div>
+          <div className="hero-label-large">
+            <div className="hero-label-block">
+              <p className="label-block-text-main">100%</p>
+              <p className="label-block-text-secondary">
+                Personalized Guidance
+              </p>
+            </div>
+            <div className="hero-label-block">
+              <p className="label-block-text-main">100%</p>
+              <p className="label-block-text-secondary">
+                Personalized Guidance
+              </p>
+            </div>
+            <div className="hero-label-block">
+              <p className="label-block-text-main">100%</p>
+              <p className="label-block-text-secondary">
+                Personalized Guidance
+              </p>
+            </div>
+          </div>
         </div>
         <div className="hero-img">
           <img src="https://t3.ftcdn.net/jpg/02/08/75/34/360_F_208753444_wxbyQdNk3HptqXepy0bW32KUvqh1jZ7V.jpg" />
