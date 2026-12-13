@@ -33,7 +33,8 @@ export function Footer() {
         <div className="footer-container-two-listitems">
           <ul>
             <li>Nelixsa Colon</li>
-            <li>Phone: (321) 424-0017</li>
+            <li>(321) 424-0017</li>
+            <li>Neststepcolon@gmail.com</li>
           </ul>
         </div>
       </div>
