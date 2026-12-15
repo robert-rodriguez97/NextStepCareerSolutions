@@ -650,15 +650,16 @@ export default function LandingPage() {
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
-                stroke-width="1.5"
-                stroke="currentColor"
-                className="size-6 expertise-svg"
+                id="Payments--Streamline-Rounded-Material"
+                height="24"
+                width="24"
               >
+                <desc>Payments Streamline Icon: https://streamlinehq.com</desc>
                 <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M12 6v6l4 2"
-                />
+                  fill="#000000"
+                  d="M13.5 13.5c-0.83335 0 -1.54165 -0.29165 -2.125 -0.875S10.5 11.33335 10.5 10.5s0.29165 -1.54165 0.875 -2.125S12.66665 7.5 13.5 7.5s1.54165 0.29165 2.125 0.875S16.5 9.66665 16.5 10.5s-0.29165 1.54165 -0.875 2.125S14.33335 13.5 13.5 13.5Zm-8 3.5c-0.4125 0 -0.765585 -0.1469 -1.05925 -0.44075C4.146915 16.2656 4 15.9125 4 15.5V5.5c0 -0.4125 0.146915 -0.765665 0.44075 -1.0595C4.734415 4.146835 5.0875 4 5.5 4h16c0.4125 0 0.76565 0.146835 1.0595 0.4405 0.29365 0.293835 0.4405 0.647 0.4405 1.0595v10c0 0.4125 -0.14685 0.7656 -0.4405 1.05925C22.26565 16.8531 21.9125 17 21.5 17H5.5Zm2.5 -1.5h11c0 -0.7 0.24165 -1.29165 0.725 -1.775C20.20835 13.24165 20.8 13 21.5 13V8c-0.7 0 -1.29165 -0.24165 -1.775 -0.725C19.24165 6.79165 19 6.2 19 5.5H8c0 0.7 -0.24165 1.29165 -0.725 1.775C6.79165 7.75835 6.2 8 5.5 8v5c0.7 0 1.29165 0.24165 1.775 0.725 0.48335 0.48335 0.725 1.075 0.725 1.775Zm11.25 4.5H2.5c-0.4125 0 -0.765585 -0.1469 -1.05925 -0.44075C1.146915 19.2656 1 18.9125 1 18.5V7.75c0 -0.2125 0.072335 -0.39065 0.217 -0.5345 0.1445 -0.14365 0.323665 -0.2155 0.5375 -0.2155 0.213665 0 0.391335 0.07185 0.533 0.2155 0.141665 0.14385 0.2125 0.322 0.2125 0.5345V18.5h16.75c0.2125 0 0.39065 0.07235 0.5345 0.217 0.14365 0.1445 0.2155 0.32365 0.2155 0.5375 0 0.21365 -0.07185 0.39135 -0.2155 0.533 -0.14385 0.14165 -0.322 0.2125 -0.5345 0.2125Z"
+                  stroke-width="0.5"
+                ></path>
               </svg>
               <span className="mission-span">Payment Options</span>
             </div>
@@ -674,18 +675,20 @@ export default function LandingPage() {
             <PaymentCard
               icon={
                 <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="none"
+                  role="img"
                   viewBox="0 0 24 24"
-                  stroke-width="1.5"
-                  stroke="currentColor"
-                  className="size-6 expertise-svg"
+                  xmlns="http://www.w3.org/2000/svg"
+                  id="Zelle--Streamline-Simple-Icons"
+                  height="24"
+                  width="24"
                 >
+                  <desc>Zelle Streamline Icon: https://streamlinehq.com</desc>
+                  <title>Zelle</title>
                   <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M12 6v6l4 2"
-                  />
+                    d="M13.559 24h-2.841a0.483 0.483 0 0 1 -0.483 -0.483v-2.765H5.638a0.667 0.667 0 0 1 -0.666 -0.666v-2.234a0.67 0.67 0 0 1 0.142 -0.412l8.139 -10.382h-7.25a0.667 0.667 0 0 1 -0.667 -0.667V3.914c0 -0.367 0.299 -0.666 0.666 -0.666h4.23V0.483c0 -0.266 0.217 -0.483 0.483 -0.483h2.841c0.266 0 0.483 0.217 0.483 0.483v2.765h4.323c0.367 0 0.666 0.299 0.666 0.666v2.137a0.67 0.67 0 0 1 -0.141 0.41l-8.19 10.481h7.665c0.367 0 0.666 0.299 0.666 0.666v2.477a0.667 0.667 0 0 1 -0.666 0.667h-4.32v2.765a0.483 0.483 0 0 1 -0.483 0.483Z"
+                    fill="#000000"
+                    stroke-width="1"
+                  ></path>
                 </svg>
               }
               title="Zelle"
@@ -698,15 +701,20 @@ export default function LandingPage() {
                   xmlns="http://www.w3.org/2000/svg"
                   fill="none"
                   viewBox="0 0 24 24"
-                  stroke-width="1.5"
-                  stroke="currentColor"
-                  className="size-6 expertise-svg"
+                  id="Apple-Logo--Streamline-Logos"
+                  height="24"
+                  width="24"
                 >
+                  <desc>
+                    Apple Logo Streamline Icon: https://streamlinehq.com
+                  </desc>
                   <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M12 6v6l4 2"
-                  />
+                    fill="#000000"
+                    fill-rule="evenodd"
+                    d="M12 5.5c0 -3 1.5 -4.5 4.5 -4.5 0 3 -1.5 4.5 -4.5 4.5Zm-1.327 1.633c-0.642 -0.295 -1.378 -0.633 -2.337 -0.633 -2.129 0 -5.323 2.129 -5.323 6.387C3.013 17.145 5.713 23 8.336 23c0.798 0 1.33 -0.266 1.863 -0.532 0.532 -0.266 1.064 -0.532 1.863 -0.532 0.798 0 1.463 0.266 2.129 0.532 0.665 0.266 1.33 0.532 2.129 0.532 1.835 0 3.707 -2.864 4.666 -6.044 -0.882 -0.32 -2.646 -1.971 -2.646 -4.069 0 -2.706 1.237 -3.923 1.855 -4.33C19.08 7.186 17.528 6.5 16.32 6.5c-0.96 0 -1.864 0.338 -2.654 0.633 -0.613 0.228 -1.157 0.432 -1.604 0.432 -0.448 0 -0.89 -0.204 -1.389 -0.432Z"
+                    clip-rule="evenodd"
+                    stroke-width="1"
+                  ></path>
                 </svg>
               }
               title="Apple Pay"
@@ -716,18 +724,20 @@ export default function LandingPage() {
             <PaymentCard
               icon={
                 <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="none"
+                  role="img"
                   viewBox="0 0 24 24"
-                  stroke-width="1.5"
-                  stroke="currentColor"
-                  className="size-6 expertise-svg"
+                  xmlns="http://www.w3.org/2000/svg"
+                  id="Cashapp--Streamline-Simple-Icons"
+                  height="24"
+                  width="24"
                 >
+                  <desc>Cashapp Streamline Icon: https://streamlinehq.com</desc>
+                  <title>Cash App</title>
                   <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M12 6v6l4 2"
-                  />
+                    d="M23.59 3.475a5.1 5.1 0 0 0 -3.05 -3.05c-1.31 -0.42 -2.5 -0.42 -4.92 -0.42H8.36c-2.4 0 -3.61 0 -4.9 0.4a5.1 5.1 0 0 0 -3.05 3.06C0 4.765 0 5.965 0 8.365v7.27c0 2.41 0 3.6 0.4 4.9a5.1 5.1 0 0 0 3.05 3.05c1.3 0.41 2.5 0.41 4.9 0.41h7.28c2.41 0 3.61 0 4.9 -0.4a5.1 5.1 0 0 0 3.06 -3.06c0.41 -1.3 0.41 -2.5 0.41 -4.9v-7.25c0 -2.41 0 -3.61 -0.41 -4.91zm-6.17 4.63 -0.93 0.93a0.5 0.5 0 0 1 -0.67 0.01 5 5 0 0 0 -3.22 -1.18c-0.97 0 -1.94 0.32 -1.94 1.21 0 0.9 1.04 1.2 2.24 1.65 2.1 0.7 3.84 1.58 3.84 3.64 0 2.24 -1.74 3.78 -4.58 3.95l-0.26 1.2a0.49 0.49 0 0 1 -0.48 0.39H9.63l-0.09 -0.01a0.5 0.5 0 0 1 -0.38 -0.59l0.28 -1.27a6.54 6.54 0 0 1 -2.88 -1.57v-0.01a0.48 0.48 0 0 1 0 -0.68l1 -0.97a0.49 0.49 0 0 1 0.67 0c0.91 0.86 2.13 1.34 3.39 1.32 1.3 0 2.17 -0.55 2.17 -1.42 0 -0.87 -0.88 -1.1 -2.54 -1.72 -1.76 -0.63 -3.43 -1.52 -3.43 -3.6 0 -2.42 2.01 -3.6 4.39 -3.71l0.25 -1.23a0.48 0.48 0 0 1 0.48 -0.38h1.78l0.1 0.01c0.26 0.06 0.43 0.31 0.37 0.57l-0.27 1.37c0.9 0.3 1.75 0.77 2.48 1.39l0.02 0.02c0.19 0.2 0.19 0.5 0 0.68z"
+                    fill="#000000"
+                    stroke-width="1"
+                  ></path>
                 </svg>
               }
               title="Cash App"
@@ -747,9 +757,10 @@ export default function LandingPage() {
               <path
                 stroke-linecap="round"
                 stroke-linejoin="round"
-                d="M12 6v6l4 2"
+                d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
               />
             </svg>
+
             <label htmlFor="label" className="payment-label">
               Payment is due upon booking confirmation or service agreement.
             </label>
@@ -780,9 +791,10 @@ export default function LandingPage() {
                   <path
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    d="M12 6v6l4 2"
+                    d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"
                   />
                 </svg>
+
                 <div className="communication-card-heading-text">
                   <h4 className="communication-card-heading">
                     {" "}
@@ -806,9 +818,10 @@ export default function LandingPage() {
                     <path
                       stroke-linecap="round"
                       stroke-linejoin="round"
-                      d="M12 6v6l4 2"
+                      d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"
                     />
                   </svg>
+
                   <div className="communication-item-text">
                     <p className="communication-item-text-line">Direct Phone</p>
                     <p className="communication-item-text-line-secondary">
@@ -828,9 +841,10 @@ export default function LandingPage() {
                     <path
                       stroke-linecap="round"
                       stroke-linejoin="round"
-                      d="M12 6v6l4 2"
+                      d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"
                     />
                   </svg>
+
                   <div className="communication-item-text">
                     <p className="communication-item-text-line">
                       Offical Email
@@ -852,9 +866,15 @@ export default function LandingPage() {
                     <path
                       stroke-linecap="round"
                       stroke-linejoin="round"
-                      d="M12 6v6l4 2"
+                      d="M6.827 6.175A2.31 2.31 0 0 1 5.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 0 0-1.134-.175 2.31 2.31 0 0 1-1.64-1.055l-.822-1.316a2.192 2.192 0 0 0-1.736-1.039 48.774 48.774 0 0 0-5.232 0 2.192 2.192 0 0 0-1.736 1.039l-.821 1.316Z"
+                    />
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M16.5 12.75a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0ZM18.75 10.5h.008v.008h-.008V10.5Z"
                     />
                   </svg>
+
                   <div className="communication-item-text">
                     <p className="communication-item-text-line">Instagram</p>
                     <p className="communication-item-text-line-secondary">
@@ -874,9 +894,10 @@ export default function LandingPage() {
                     <path
                       stroke-linecap="round"
                       stroke-linejoin="round"
-                      d="M12 6v6l4 2"
+                      d="M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244"
                     />
                   </svg>
+
                   <div className="communication-item-text">
                     <p className="communication-item-text-line">Linktree Hub</p>
                     <p className="communication-item-text-line-secondary">
@@ -898,9 +919,10 @@ export default function LandingPage() {
                 <path
                   stroke-linecap="round"
                   stroke-linejoin="round"
-                  d="M12 6v6l4 2"
+                  d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"
                 />
               </svg>
+
               <div className="connections-label-text">
                 <p className="connections-label-text-line">
                   Flexible Consultations
