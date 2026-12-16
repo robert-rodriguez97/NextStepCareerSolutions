@@ -128,6 +128,7 @@ export function Footer() {
                 href="https://linktr.ee/nextstepcolon"
                 target="_blank"
                 rel="noopener noreferrer"
+                className="gold-link"
               >
                 linktr.ee/nextstepcolon
               </a>
