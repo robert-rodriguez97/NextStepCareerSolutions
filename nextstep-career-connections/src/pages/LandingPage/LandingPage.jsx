@@ -377,17 +377,23 @@ export default function LandingPage() {
               svg={
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke-width="1.5"
-                  stroke="currentColor"
-                  className="size-6 expertise-svg"
+                  viewBox="-1.5 -1.5 48 48"
+                  id="Content-Paper-Edit--Streamline-Ultimate"
+                  height="48"
+                  width="48"
+                  className="size-6 service-svg"
                 >
+                  <desc>
+                    Content Paper Edit Streamline Icon: https://streamlinehq.com
+                  </desc>
                   <path
+                    d="M42.425625 27.881249999999998 28.125 42.1875l-7.03125 1.40625 1.40625 -7.03125 14.308125 -14.30625a3.961875 3.961875 0 0 1 5.608125 0l0.016874999999999998 0.015a3.9675000000000002 3.9675000000000002 0 0 1 -0.0075 5.61zM15.461250000000001 37.96875h-11.25a2.8125 2.8125 0 0 1 -2.8125 -2.8125V4.21875a2.8125 2.8125 0 0 1 2.8125 -2.8125h28.125a2.8125 2.8125 0 0 1 2.8125 2.8125V16.875m-19.6875 -7.03125h11.25m-16.875 8.4375h16.875m-16.875 8.4375h14.0625"
+                    fill="none"
+                    stroke="#00382e"
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    d="M12 6v6l4 2"
-                  />
+                    stroke-width="3"
+                  ></path>
                 </svg>
               }
               quote='"Start your job search with a resume that gets you noticed."'
@@ -409,12 +415,12 @@ export default function LandingPage() {
                   viewBox="0 0 24 24"
                   stroke-width="1.5"
                   stroke="currentColor"
-                  className="size-6 expertise-svg"
+                  className="size-6 service-svg"
                 >
                   <path
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    d="M12 6v6l4 2"
+                    d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"
                   />
                 </svg>
               }
@@ -430,18 +436,40 @@ export default function LandingPage() {
               price="$60"
               svg={
                 <svg
+                  viewBox="-1.5 -1.5 48 48"
                   xmlns="http://www.w3.org/2000/svg"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke-width="1.5"
-                  stroke="currentColor"
-                  className="size-6 expertise-svg"
+                  id="Common-File-Stack--Streamline-Ultimate"
+                  height="48"
+                  width="48"
+                  className="size-6 service-svg"
                 >
+                  <desc>
+                    Common File Stack Streamline Icon: https://streamlinehq.com
+                  </desc>
                   <path
+                    d="M32.34375 43.59375H7.03125a2.8125 2.8125 0 0 1 -2.8125 -2.8125V9.84375"
+                    fill="none"
+                    stroke="#00382e"
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    d="M12 6v6l4 2"
-                  />
+                    stroke-width="3"
+                  ></path>
+                  <path
+                    d="M37.96875 37.96875H12.65625a2.8125 2.8125 0 0 1 -2.8125 -2.8125V4.21875"
+                    fill="none"
+                    stroke="#00382e"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="3"
+                  ></path>
+                  <path
+                    d="M40.78125 29.53125a2.8125 2.8125 0 0 1 -2.8125 2.8125H18.28125a2.8125 2.8125 0 0 1 -2.8125 -2.8125V4.21875a2.8125 2.8125 0 0 1 2.8125 -2.8125h14.304374999999999a2.8125 2.8125 0 0 1 1.9875 0.823125l5.385 5.385a2.8125 2.8125 0 0 1 0.823125 1.9875Z"
+                    fill="none"
+                    stroke="#00382e"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="3"
+                  ></path>
                 </svg>
               }
               quote='"Make a strong first impression with a complete application package."'
@@ -457,16 +485,41 @@ export default function LandingPage() {
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   fill="none"
-                  viewBox="0 0 24 24"
-                  stroke-width="1.5"
-                  stroke="currentColor"
-                  className="size-6 expertise-svg"
+                  viewBox="-1.715 -1.715 48 48"
+                  id="Fastforward-Clock--Streamline-Core"
+                  height="48"
+                  width="48"
+                  className="size-6 service-svg"
                 >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M12 6v6l4 2"
-                  />
+                  <desc>
+                    Fastforward Clock Streamline Icon: https://streamlinehq.com
+                  </desc>
+                  <g id="fastforward-clock--time-clock-reset-stopwatch-circle-measure-loading">
+                    <path
+                      id="Vector"
+                      stroke="#00382e"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M22.284999999999997 11.142499999999998V22.284999999999997h7.9589285714285705"
+                      stroke-width="3.43"
+                    ></path>
+                    <path
+                      id="Ellipse 1916"
+                      stroke="#00382e"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M41.39215899999999 14.326071428571428C38.27385078571428 6.848021321428571 30.893217964285714 1.5917857142857141 22.284999999999997 1.5917857142857141 10.856456107142856 1.5917857142857141 1.5917857142857141 10.856456107142856 1.5917857142857141 22.284999999999997c0 11.42870307142857 9.264670392857141 20.693214285714284 20.693214285714284 20.693214285714284 9.785025142857142 0 17.98367664285714 -6.791512928571429 20.139591214285712 -15.917857142857141"
+                      stroke-width="3.43"
+                    ></path>
+                    <path
+                      id="Vector_2"
+                      stroke="#00382e"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M42.97821428571428 6.3671428571428565v7.9589285714285705H35.01928571428571"
+                      stroke-width="3.43"
+                    ></path>
+                  </g>
                 </svg>
               }
               quote='"Keep your resume current, polished, and ready for new opportunities."'
@@ -487,12 +540,12 @@ export default function LandingPage() {
                   viewBox="0 0 24 24"
                   stroke-width="1.5"
                   stroke="currentColor"
-                  className="size-6 expertise-svg"
+                  className="size-6 service-svg"
                 >
                   <path
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    d="M12 6v6l4 2"
+                    d="m15.75 15.75-2.489-2.489m0 0a3.375 3.375 0 1 0-4.773-4.773 3.375 3.375 0 0 0 4.774 4.774ZM21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"
                   />
                 </svg>
               }
@@ -509,18 +562,18 @@ export default function LandingPage() {
               price="$45"
               svg={
                 <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="none"
                   viewBox="0 0 24 24"
-                  stroke-width="1.5"
-                  stroke="currentColor"
-                  className="size-6 expertise-svg"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  height="24"
+                  width="24"
+                  className="service-svg"
                 >
                   <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M12 6v6l4 2"
-                  />
+                    d="M13.1113 13.6104c2.1479 -2.1479 5.6305 -2.1479 7.7783 0 2.1476 2.1479 2.1478 5.6305 0 7.7783 -0.2928 0.2929 -0.7686 0.2929 -1.0615 0 -0.2926 -0.2928 -0.2924 -0.7677 0 -1.0606 1.5621 -1.5621 1.5621 -4.0951 0 -5.6572 -1.5621 -1.5619 -4.0942 -1.562 -5.6562 0 -1.5621 1.5621 -1.5621 4.0951 0 5.6572 0.2926 0.2929 0.2928 0.7678 0 1.0606 -0.2928 0.2926 -0.7677 0.2925 -1.0606 0 -2.1479 -2.1479 -2.1479 -5.6305 0 -7.7783M11.75 13c0.174 0 0.3432 0.0202 0.5059 0.0576 -0.4029 0.4301 -0.7476 0.9151 -1.0225 1.4424H4.25c-0.41421 0 -0.75 0.3358 -0.75 0.75 0 0.1124 -0.00436 0.225 0.00684 0.3369 0.00748 0.0747 0.02308 0.1884 0.05566 0.3281 0.06577 0.2819 0.19704 0.6575 0.45801 1.0303C4.51424 17.6505 5.57844 18.5 8 18.5c1.0957 0 1.91266 -0.1758 2.5254 -0.4316 0.0446 0.5154 0.1497 1.0133 0.3076 1.4873C10.0709 19.8306 9.13872 20 8 20c-2.82822 0 -4.38918 -1.0256 -5.20801 -2.1953 -0.39505 -0.5644 -0.59211 -1.1267 -0.69043 -1.5479 -0.04932 -0.2114 -0.07485 -0.3911 -0.08789 -0.5214C1.99751 15.5735 2 15.4126 2 15.25 2 14.0074 3.00736 13 4.25 13zm3.1328 2.3779c1.1716 -1.1713 3.0707 -1.1715 4.2422 0s1.1714 3.0706 0 4.2422c-0.2929 0.2929 -0.7677 0.2929 -1.0605 0s-0.2929 -0.7677 0 -1.0605c0.5855 -0.5858 0.5857 -1.5354 0 -2.1211 -0.5858 -0.5857 -1.5353 -0.5856 -2.1211 0 -0.5858 0.5858 -0.5858 1.5353 0 2.1211 0.2927 0.2927 0.2925 0.7676 0 1.0605 -0.2929 0.2929 -0.7677 0.2929 -1.0606 0 -1.1716 -1.1716 -1.1716 -3.0706 0 -4.2422M8 3c2.2091 0 4 1.79086 4 4s-1.7909 4 -4 4c-2.20914 0 -4 -1.79086 -4 -4s1.79086 -4 4 -4m9 2c1.6569 0 3 1.34315 3 3s-1.3431 3 -3 3 -3 -1.34315 -3 -3 1.3431 -3 3 -3m-9 -0.5C6.61929 4.5 5.5 5.61929 5.5 7S6.61929 9.5 8 9.5s2.5 -1.11929 2.5 -2.5S9.38071 4.5 8 4.5m9 2c-0.8284 0 -1.5 0.67157 -1.5 1.5s0.6716 1.5 1.5 1.5 1.5 -0.67157 1.5 -1.5 -0.6716 -1.5 -1.5 -1.5"
+                    fill="#00382e"
+                    stroke-width="1"
+                  ></path>
                 </svg>
               }
               quote='"Prepare with confidence. Interview with purpose."'
@@ -538,18 +591,22 @@ export default function LandingPage() {
               price="$50"
               svg={
                 <svg
+                  className="service-svg"
+                  viewBox="0 0 16 16"
+                  fill="#00382e"
                   xmlns="http://www.w3.org/2000/svg"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke-width="1.5"
-                  stroke="currentColor"
-                  className="size-6 expertise-svg"
+                  id="Arrow-Up-Circle-Line--Streamline-Remix"
+                  height="16"
+                  width="16"
                 >
+                  <desc>
+                    Arrow Up Circle Line Streamline Icon:
+                    https://streamlinehq.com
+                  </desc>
                   <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M12 6v6l4 2"
-                  />
+                    d="M8 1.3333333333333333c3.6799999999999997 0 6.666666666666666 2.986666666666667 6.666666666666666 6.666666666666666s-2.986666666666667 6.666666666666666 -6.666666666666666 6.666666666666666S1.3333333333333333 11.68 1.3333333333333333 8 4.32 1.3333333333333333 8 1.3333333333333333Zm0 12c2.9466666666666663 0 5.333333333333333 -2.3866666666666667 5.333333333333333 -5.333333333333333s-2.3866666666666667 -5.333333333333333 -5.333333333333333 -5.333333333333333 -5.333333333333333 2.3866666666666667 -5.333333333333333 5.333333333333333 2.3866666666666667 5.333333333333333 5.333333333333333 5.333333333333333Zm0.6666666666666666 -5.333333333333333v2.6666666666666665h-1.3333333333333333v-2.6666666666666665H5.333333333333333l2.6666666666666665 -2.6666666666666665 2.6666666666666665 2.6666666666666665h-2Z"
+                    stroke-width="0.6667"
+                  ></path>
                 </svg>
               }
               quote='"Turn your career goals into a plan of action."'
@@ -582,14 +639,14 @@ export default function LandingPage() {
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
-                stroke-width="1.5"
+                strokeWidth="1.5"
                 stroke="currentColor"
-                className="size-6 expertise-svg"
+                className="size-6 pckg-svg-one"
               >
                 <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M12 6v6l4 2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0 1 12 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 0 1-.673-.38m0 0A2.18 2.18 0 0 1 3 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 0 1 3.413-.387m7.5 0V5.25A2.25 2.25 0 0 0 13.5 3h-3a2.25 2.25 0 0 0-2.25 2.25v.894m7.5 0a48.667 48.667 0 0 0-7.5 0M12 12.75h.008v.008H12v-.008Z"
                 />
               </svg>
             }
@@ -616,14 +673,14 @@ export default function LandingPage() {
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
                 viewBox="0 0 24 24"
-                stroke-width="1.5"
+                strokeWidth="1.5"
                 stroke="currentColor"
-                className="size-6 expertise-svg"
+                className="size-6 pckg-svg-two"
               >
                 <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M12 6v6l4 2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.631 8.41m5.96 5.96a14.926 14.926 0 0 1-5.841 2.58m-.119-8.54a6 6 0 0 0-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 0 0-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 0 1-2.448-2.448 14.9 14.9 0 0 1 .06-.312m-2.24 2.39a4.493 4.493 0 0 0-1.757 4.306 4.493 4.493 0 0 0 4.306-1.758M16.5 9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"
                 />
               </svg>
             }

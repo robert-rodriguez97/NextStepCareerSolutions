@@ -340,6 +340,33 @@ ul {
   border-radius: 8px;
 }
 
+.pckg-svg-one {
+  width: 44px;
+  height: 44px;
+  margin-right: 8px;
+  color: #00382e;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.pckg-svg-two {
+  width: 44px;
+  height: 44px;
+  margin-right: 8px;
+  color: #f09700;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.service-svg {
+  width: 40px;
+  height: 40px;
+  margin-right: 8px;
+  color: #00382e;
+  padding: 6px;
+  border-radius: 8px;
+}
+
 .about-right-wrapper {
   display: flex;
   flex-direction: column;
