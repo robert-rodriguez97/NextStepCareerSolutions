@@ -1315,7 +1315,12 @@ export default function LandingPage() {
                   your personalized consultation.
                 </p>
               </div>
-              <a href="#" className="consultation-card-button">
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSdLg8M94yf66gkDk82bHrQBCAA-BmrMD5ljZRzSkDsoecc27g/viewform"
+                target="_blank" // Opens the link in a new tab
+                rel="noopener noreferrer"
+                className="consultation-card-button"
+              >
                 Book a Consultation
               </a>
               <label htmlFor="consultation-form" className="label-small">
