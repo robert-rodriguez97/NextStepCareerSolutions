@@ -48,16 +48,14 @@ export default function LandingPage() {
               </p>
             </div>
             <div className="hero-label-block">
-              <p className="label-block-text-main">100%</p>
-              <p className="label-block-text-secondary">
-                Personalized Guidance
-              </p>
+              <p className="label-block-text-main">ATS</p>
+              <p className="label-block-text-secondary">Optimized Formats</p>
             </div>
             <div className="hero-label-block">
-              <p className="label-block-text-main">100%</p>
-              <p className="label-block-text-secondary">
-                Personalized Guidance
+              <p className="label-block-text-main block-text-main-gold">
+                Bilingual
               </p>
+              <p className="label-block-text-secondary">Empowerment Support</p>
             </div>
           </div>
         </div>

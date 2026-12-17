@@ -62,6 +62,22 @@ img {
   border-radius: 12px;
 }
 
+.label-block-text-main {
+  font-size: 26px;
+  font-weight: bold;
+  color: #00382e;
+  margin: 0;
+}
+
+.block-text-main-gold {
+  color: #a86900;
+}
+
+.label-block-text-secondary {
+  font-size: 14px;
+  color: #606060;
+}
+
 .hero-text-content {
   display: flex;
   flex-direction: column;
@@ -131,9 +147,14 @@ h1 {
 
 .hero-label-large {
   display: flex;
-  gap: 16px;
+  align-items: center;
+  gap: 30px;
   margin-top: 16px;
   flex-direction: row;
+  padding: 20px;
+  background-color: #dbf5ff;
+  border-radius: 20px;
+  max-width: fit-content;
 }
 
 /* Mission Section */
