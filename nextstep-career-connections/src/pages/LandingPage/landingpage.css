@@ -42,7 +42,7 @@ img {
 .label-circle {
   width: 12px;
   height: 12px;
-  background-color: #fff;
+  background-color: #f09700;
   border-radius: 50%;
 }
 
@@ -367,10 +367,20 @@ ul {
 }
 
 .exp-list-item {
+  display: flex;
+  align-items: center;
   padding: 14px;
   border-radius: 12px;
   background-color: #dbf5ff;
   margin-bottom: 8px;
+}
+
+.exp-list-item-svg {
+  width: 34px;
+  height: 34px;
+  margin-right: 8px;
+  padding: 6px;
+  border-radius: 8px;
 }
 
 .expertise-item {
