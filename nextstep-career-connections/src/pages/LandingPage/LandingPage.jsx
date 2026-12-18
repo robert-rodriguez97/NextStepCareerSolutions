@@ -35,7 +35,7 @@ export default function LandingPage() {
           </label>
 
           <div className="heading-main">
-            <h1>NextStep Career Solutions</h1>
+            <h1>NextStep Career Connections</h1>
             <h2 className="heading-sub">
               {t("Your goals. Your potential. Your next opportunity.")}
             </h2>
@@ -48,10 +48,12 @@ export default function LandingPage() {
             </p>
           </div>
           <div className="hero-btns-container">
-            <button className="hero-btn-primary">
+            <button className="hero-btn-primary" href="#services">
               {t("Explore Services")}
             </button>
-            <button className="hero-btn-secondary">{t("Contact Us")}</button>
+            <button className="hero-btn-secondary" href="#contact">
+              {t("Contact Us")}
+            </button>
           </div>
           <div className="hero-label-large">
             <div className="hero-label-block">

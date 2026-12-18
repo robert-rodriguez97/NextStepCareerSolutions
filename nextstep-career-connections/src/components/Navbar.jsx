@@ -5,7 +5,7 @@ export default function Navbar({ language, onToggleLanguage, t }) {
     <BootstrapNavbar expand="lg" bg="light" variant="light">
       <Container fluid>
         <BootstrapNavbar.Brand href="/">
-          NextStep Career Solutions
+          NextStep Career Connections
         </BootstrapNavbar.Brand>
         <button
           type="button"
