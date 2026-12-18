@@ -5,6 +5,7 @@ import PackageCard from "../../components/PackageCard.jsx";
 import PaymentCard from "../../components/PaymentCard.jsx";
 import { Footer } from "../../components/Footer.jsx";
 import { spanish } from "./spanish.js";
+import { motion } from "motion/react";
 import "./landingpage.css";
 
 export default function LandingPage() {
@@ -27,7 +28,12 @@ export default function LandingPage() {
         />
       </div>
       <div className="hero-container">
-        <div className="hero-text-content">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="hero-text-content"
+        >
           <label className="hero-label">
             {" "}
             <div className="label-circle"></div>
@@ -77,12 +83,22 @@ export default function LandingPage() {
               </p>
             </div>
           </div>
-        </div>
-        <div className="hero-img">
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, x: 20 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ duration: 0.8 }}
+          className="hero-img"
+        >
           <img src="https://t3.ftcdn.net/jpg/02/08/75/34/360_F_208753444_wxbyQdNk3HptqXepy0bW32KUvqh1jZ7V.jpg" />
-        </div>
+        </motion.div>
       </div>
-      <section className="mission-section">
+      <motion.section
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.8, delay: 0.4 }}
+        className="mission-section"
+      >
         <div className="section-heading-container">
           <div className="span-wrapper">
             <svg
@@ -218,7 +234,7 @@ export default function LandingPage() {
             </p>
           </div>
         </div>
-      </section>
+      </motion.section>
       <section className="about-section" id="about">
         <div className="about-heading-container">
           <div className="about-heading-left">
