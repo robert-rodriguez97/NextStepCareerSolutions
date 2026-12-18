@@ -8,6 +8,7 @@ function PackageCard({
   listItems,
   footerHeading,
   footerText,
+  includedLabel,
 }) {
   return (
     <div className={`package-card ${className}`}>
@@ -23,7 +24,7 @@ function PackageCard({
         <p>{description}</p>
       </div>
       <div className="list-items-container">
-        <h4>What's Included</h4>
+        <h4>{includedLabel}</h4>
         <ul>
           {listItems &&
             listItems.map((item, index) => (

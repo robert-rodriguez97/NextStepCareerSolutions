@@ -2,6 +2,13 @@
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
+## Language toggle
+
+The navbar switches the landing page between English and Spanish. English is
+the default when the page loads. Spanish translations are maintained in
+`src/pages/LandingPage/spanish.js`; update that file when adding or changing
+translatable page copy.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)

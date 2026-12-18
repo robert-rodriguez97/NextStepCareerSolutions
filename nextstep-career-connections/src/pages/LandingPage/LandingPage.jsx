@@ -1,61 +1,78 @@
+import { useEffect, useState } from "react";
 import Navbar from "../../components/Navbar.jsx";
 import ServiceCard from "../../components/ServiceCard.jsx";
 import PackageCard from "../../components/PackageCard.jsx";
 import PaymentCard from "../../components/PaymentCard.jsx";
 import { Footer } from "../../components/Footer.jsx";
+import { spanish } from "./spanish.js";
 import "./landingpage.css";
 
 export default function LandingPage() {
+  const [language, setLanguage] = useState("en");
+  const t = (text) => (language === "es" ? spanish[text] : text);
+
+  useEffect(() => {
+    document.documentElement.lang = language;
+  }, [language]);
+
   return (
     <div className="main-container">
       <div className="navbar-container bg-light">
-        <Navbar />
+        <Navbar
+          language={language}
+          onToggleLanguage={() =>
+            setLanguage((current) => (current === "en" ? "es" : "en"))
+          }
+          t={t}
+        />
       </div>
       <div className="hero-container">
         <div className="hero-text-content">
           <label className="hero-label">
             {" "}
             <div className="label-circle"></div>
-            Vanguard Career Guidance
+            {t("Vanguard Career Guidance")}
           </label>
 
           <div className="heading-main">
             <h1>NextStep Career Solutions</h1>
             <h2 className="heading-sub">
-              Your goals. Your potential. Your next opportunity.
+              {t("Your goals. Your potential. Your next opportunity.")}
             </h2>
           </div>
           <div className="hero-paragraph-container">
             <p className="hero-paragraph">
-              We provide professional career development and employment support
-              services desighned to help individuals improve their professional
-              imagem, strengthen their job applications, and navigate the job
-              search process with confidence. Our services focus on creating
-              professional resumes, developing effective cover letters, updating
-              existing resumes and providing job search assitance tailored to
-              each client's career goals.
+              {t(
+                "We provide professional career development and employment support services desighned to help individuals improve their professional imagem, strengthen their job applications, and navigate the job search process with confidence. Our services focus on creating professional resumes, developing effective cover letters, updating existing resumes and providing job search assitance tailored to each client's career goals.",
+              )}
             </p>
           </div>
           <div className="hero-btns-container">
-            <button className="hero-btn-primary">Explore Services</button>
-            <button className="hero-btn-secondary">Contact Us</button>
+            <button className="hero-btn-primary">
+              {t("Explore Services")}
+            </button>
+            <button className="hero-btn-secondary">{t("Contact Us")}</button>
           </div>
           <div className="hero-label-large">
             <div className="hero-label-block">
               <p className="label-block-text-main">100%</p>
               <p className="label-block-text-secondary">
-                Personalized Guidance
+                {t("Personalized Guidance")}
               </p>
             </div>
             <div className="hero-label-block">
               <p className="label-block-text-main">ATS</p>
-              <p className="label-block-text-secondary">Optimized Formats</p>
+              <p className="label-block-text-secondary">
+                {t("Optimized Formats")}
+              </p>
             </div>
             <div className="hero-label-block">
               <p className="label-block-text-main block-text-main-gold">
-                Bilingual
+                {t("Bilingual")}
               </p>
-              <p className="label-block-text-secondary">Empowerment Support</p>
+              <p className="label-block-text-secondary">
+                {t("Empowerment Support")}
+              </p>
             </div>
           </div>
         </div>
@@ -117,29 +134,26 @@ export default function LandingPage() {
                 ></path>
               </g>
             </svg>
-            <span className="mission-span">Our Foundation & Purpose</span>
+            <span className="mission-span">
+              {t("Our Foundation & Purpose")}
+            </span>
           </div>
           <h2 className="section-heading">
-            Empowering Your Pathway to
-            <br /> Sustainable Success
+            {t("Empowering Your Pathway to")} <br />
+            {t("Sustainable Success")}
           </h2>
         </div>
         <div className="mission-content">
           <div className="mission-block-one">
             <p className="mission-paragraph-bold">
-              At NextStep Career Solutions, we believe everyone deserves the
-              opportunity to build a successful and fulfilling career. Our
-              mission is to empower individuals by providing personalized
-              employment support, career guidance, and resources that help them
-              move forward with confidence.
+              {t(
+                "At NextStep Career Solutions, we believe everyone deserves the opportunity to build a successful and fulfilling career. Our mission is to empower individuals by providing personalized employment support, career guidance, and resources that help them move forward with confidence.",
+              )}
             </p>
             <p className="mission-paragraph-light">
-              We offer practical, career-focused services designed to help
-              individuals navigate the job market, strengthen their professional
-              skills, and pursue new employment opportunites. Whether you are
-              entering the workforce, looking for a career change, returning to
-              employment, or seeking opportunites for professional growth, we
-              are here to help you take your next step.
+              {t(
+                "We offer practical, career-focused services designed to help individuals navigate the job market, strengthen their professional skills, and pursue new employment opportunites. Whether you are entering the workforce, looking for a career change, returning to employment, or seeking opportunites for professional growth, we are here to help you take your next step.",
+              )}
             </p>
             <div className="mission-statement-container">
               <h4 className="mission-statement-heading">
@@ -157,12 +171,12 @@ export default function LandingPage() {
                     d="M3 3v1.5M3 21v-6m0 0 2.77-.693a9 9 0 0 1 6.208.682l.108.054a9 9 0 0 0 6.086.71l3.114-.732a48.524 48.524 0 0 1-.005-10.499l-3.11.732a9 9 0 0 1-6.085-.711l-.108-.054a9 9 0 0 0-6.208-.682L3 4.5M3 15V4.5"
                   />
                 </svg>
-                Mission Statement
+                {t("Mission Statement")}
               </h4>
               <p className="mission-statement-paragraph">
-                "Our mission is to empower individuals to achieve their career
-                goals by providing personalized support, practical resources,
-                and expert guidance throughout their professional journey."
+                {t(
+                  '"Our mission is to empower individuals to achieve their career goals by providing personalized support, practical resources, and expert guidance throughout their professional journey."',
+                )}
               </p>
             </div>
           </div>
@@ -183,23 +197,27 @@ export default function LandingPage() {
             </svg>
 
             <h3 className="mission-heading-secondary">
-              What Makes The
-              <br /> Business Unique
+              {t("What Makes The")} <br />
+              {t("Business Unique")}
             </h3>
             <p className="mission-paragraph-two">
-              Our approach combines personalized career support with
-              <br /> practical employment knowledge. We understand the
+              {t("Our approach combines personalized career support with")}{" "}
               <br />
-              importance of presenting each individual's experience,
-              <br /> skills, and qualifications in a professional way that
-              attracts
-              <br /> employers and helps them stand out in today's competitive
-              job market.
+              {t("practical employment knowledge. We understand the")} <br />
+              {t("importance of presenting each individual's experience,")}{" "}
+              <br />
+              {t(
+                "skills, and qualifications in a professional way that attracts",
+              )}{" "}
+              <br />
+              {t(
+                "employers and helps them stand out in today's competitive job market.",
+              )}
             </p>
           </div>
         </div>
       </section>
-      <section className="about-section">
+      <section className="about-section" id="about">
         <div className="about-heading-container">
           <div className="about-heading-left">
             <div className="span-wrapper">
@@ -266,16 +284,18 @@ export default function LandingPage() {
                   ></path>
                 </g>
               </svg>
-              <span className="mission-span">Professional Leadership</span>
+              <span className="mission-span">
+                {t("Professional Leadership")}
+              </span>
             </div>
             <h2 className="section-heading">
-              About Us/Professional
-              <br /> Background
+              {t("About Us/Professional")} <br />
+              {t("Background")}
             </h2>
           </div>
           <div className="about-heading-right">
             <blockquote className="about-heading-right-blockquote">
-              "Your goals. Your potential. Your next opportunity."
+              {t('"Your goals. Your potential. Your next opportunity."')}
             </blockquote>
           </div>
         </div>
@@ -299,28 +319,23 @@ export default function LandingPage() {
                 ></path>
               </svg>
               <div className="about-content-left-heading-wrapper">
-                <h3 className="about-content-left-heading-title">Our Team</h3>
+                <h3 className="about-content-left-heading-title">
+                  {t("Our Team")}
+                </h3>
                 <p className="about-content-left-sub">
-                  Career Guidance Practitioner & Specialist
+                  {t("Career Guidance Practitioner & Specialist")}
                 </p>
               </div>
             </div>
             <div className="about-content-left-paragraph">
               <p>
-                With professional experiecnce in employment services and
-                workforce development, I am passionate about helping individuals
-                overcome employment barries and reach their career goals. My
-                background includes resume development, job search assistance,
-                interview preparation, career guidance, job readiness training,
-                and connecting individuals with employment, education, and
-                vocational training opportunities. I believe everyone deserves
-                the opportunity to succeed. My approach combines practical
-                employment knowledge, personalized support, and a genuine
-                commitment to helping people succeed in their careers.
+                {t(
+                  "With professional experiecnce in employment services and workforce development, I am passionate about helping individuals overcome employment barries and reach their career goals. My background includes resume development, job search assistance, interview preparation, career guidance, job readiness training, and connecting individuals with employment, education, and vocational training opportunities. I believe everyone deserves the opportunity to succeed. My approach combines practical employment knowledge, personalized support, and a genuine commitment to helping people succeed in their careers.",
+                )}
               </p>
             </div>
             <div className="experience-highlights">
-              <h3>Professional Experience Includes:</h3>
+              <h3>{t("Professional Experience Includes:")}</h3>
               <div className="experience-items">
                 <ul>
                   <li className="exp-list-item">
@@ -402,7 +417,7 @@ export default function LandingPage() {
                         stroke-width="2"
                       ></path>
                     </svg>
-                    Employment Specialist at Samaritan Resource Center
+                    {t("Employment Specialist at Samaritan Resource Center")}
                   </li>
                   <li className="exp-list-item">
                     <svg
@@ -422,7 +437,7 @@ export default function LandingPage() {
                         stroke-width="0.0625"
                       ></path>
                     </svg>
-                    Housing Specialist experience
+                    {t("Housing Specialist experience")}
                   </li>
                   <li className="exp-list-item">
                     <svg
@@ -448,8 +463,9 @@ export default function LandingPage() {
                         ></path>
                       </g>
                     </svg>
-                    Case management for children and families at Coalition for
-                    the Homeless
+                    {t(
+                      "Case management for children and families at Coalition for the Homeless",
+                    )}
                   </li>
 
                   <li className="exp-list-item">
@@ -470,9 +486,9 @@ export default function LandingPage() {
                         ></path>
                       </g>
                     </svg>
-                    Experience assisting individulas with employment readiness,
-                    resume development, job applications, interview preparation,
-                    and career opportunities.
+                    {t(
+                      "Experience assisting individulas with employment readiness, resume development, job applications, interview preparation, and career opportunities.",
+                    )}
                   </li>
                 </ul>
               </div>
@@ -481,7 +497,7 @@ export default function LandingPage() {
           <div className="about-right-wrapper">
             <div className="about-content-right">
               <div className="about-content-right-heading">
-                <h3>Areas of Expertise</h3>
+                <h3>{t("Areas of Expertise")}</h3>
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   fill="none"
@@ -514,7 +530,7 @@ export default function LandingPage() {
                         d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 0 1 1.13-1.897L16.863 4.487Zm0 0L19.5 7.125"
                       />
                     </svg>
-                    Resume writing and professional formatting
+                    {t("Resume writing and professional formatting")}
                   </li>
                   <li className="expertise-item">
                     <svg
@@ -531,7 +547,7 @@ export default function LandingPage() {
                         d="M20.25 14.15v4.25c0 1.094-.787 2.036-1.872 2.18-2.087.277-4.216.42-6.378.42s-4.291-.143-6.378-.42c-1.085-.144-1.872-1.086-1.872-2.18v-4.25m16.5 0a2.18 2.18 0 0 0 .75-1.661V8.706c0-1.081-.768-2.015-1.837-2.175a48.114 48.114 0 0 0-3.413-.387m4.5 8.006c-.194.165-.42.295-.673.38A23.978 23.978 0 0 1 12 15.75c-2.648 0-5.195-.429-7.577-1.22a2.016 2.016 0 0 1-.673-.38m0 0A2.18 2.18 0 0 1 3 12.489V8.706c0-1.081.768-2.015 1.837-2.175a48.111 48.111 0 0 1 3.413-.387m7.5 0V5.25A2.25 2.25 0 0 0 13.5 3h-3a2.25 2.25 0 0 0-2.25 2.25v.894m7.5 0a48.667 48.667 0 0 0-7.5 0M12 12.75h.008v.008H12v-.008Z"
                       />
                     </svg>
-                    Employment readiness and career development
+                    {t("Employment readiness and career development")}
                   </li>
                   <li className="expertise-item">
                     <svg
@@ -548,7 +564,7 @@ export default function LandingPage() {
                         d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
                       />
                     </svg>
-                    Job search strategies
+                    {t("Job search strategies")}
                   </li>
                   <li className="expertise-item">
                     <svg
@@ -565,7 +581,7 @@ export default function LandingPage() {
                         d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"
                       />
                     </svg>
-                    Interview preparation
+                    {t("Interview preparation")}
                   </li>
                   <li className="expertise-item">
                     <svg
@@ -582,7 +598,7 @@ export default function LandingPage() {
                         d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155"
                       />
                     </svg>
-                    Professional communication
+                    {t("Professional communication")}
                   </li>
                   <li className="expertise-item">
                     <svg
@@ -604,7 +620,7 @@ export default function LandingPage() {
                         d="M4.867 19.125h.008v.008h-.008v-.008Z"
                       />
                     </svg>
-                    Employment resources and workforce development
+                    {t("Employment resources and workforce development")}
                   </li>
                   <li className="expertise-item">
                     <svg
@@ -621,21 +637,22 @@ export default function LandingPage() {
                         d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z"
                       />
                     </svg>
-                    Career guidance and employment support
+                    {t("Career guidance and employment support")}
                   </li>
                 </ul>
               </div>
             </div>
             <div className="about-quoteblock">
               <blockquote className="about-quoteblock-text">
-                "Everyone deserves the opportunity to succeed. We take pride in
-                building pathways to stable career mobility."
+                {t(
+                  '"Everyone deserves the opportunity to succeed. We take pride in building pathways to stable career mobility."',
+                )}
               </blockquote>
             </div>
           </div>
         </div>
       </section>
-      <section className="services-section">
+      <section className="services-section" id="services">
         <div className="section-heading-container">
           <div className="span-wrapper">
             <svg
@@ -658,19 +675,21 @@ export default function LandingPage() {
                 stroke-width="1"
               ></path>
             </svg>
-            <span className="mission-span">Targeted Solutions</span>
+            <span className="mission-span">{t("Targeted Solutions")}</span>
           </div>
-          <h2 className="section-heading">Services Offered</h2>
+          <h2 className="section-heading">{t("Services Offered")}</h2>
           <p className="section-subheading">
-            Comprehensive, career-focused sessions tailored to you individual
-            history, industry targets, and
-            <br /> career aspirations.
+            {t(
+              "Comprehensive, career-focused sessions tailored to you individual history, industry targets, and",
+            )}{" "}
+            <br />
+            {t("career aspirations.")}
           </p>
         </div>
         <div className="services-content">
           <div className="service-card-grid">
             <ServiceCard
-              time="45 min"
+              time={t("45 min")}
               price="$35"
               svg={
                 <svg
@@ -694,17 +713,16 @@ export default function LandingPage() {
                   ></path>
                 </svg>
               }
-              quote='"Start your job search with a resume that gets you noticed."'
-              title="Basic Resume Writing"
-              description="Need a resume but don't know where to start?
-              Our Basic Resume Writing service helps you create a clear, organized,
-              and professional resume that highlights your work history, education, 
-              skills, and qualifications. Ideal for entry-level job seekers or 
-              individuals looking for a straightforward resume to begin their
-              job search."
+              quote={t(
+                '"Start your job search with a resume that gets you noticed."',
+              )}
+              title={t("Basic Resume Writing")}
+              description={t(
+                "Need a resume but don't know where to start? Our Basic Resume Writing service helps you create a clear, organized, and professional resume that highlights your work history, education, skills, and qualifications. Ideal for entry-level job seekers or individuals looking for a straightforward resume to begin their job search.",
+              )}
             />
             <ServiceCard
-              time="60 min"
+              time={t("60 min")}
               price="$45"
               svg={
                 <svg
@@ -722,15 +740,16 @@ export default function LandingPage() {
                   />
                 </svg>
               }
-              quote='"Present your experience with confidence and professionalism."'
-              title="Professional Resume Development"
-              description="Take your resume to the next level with a professionally developed resume
-              tailored to your career goals. We focus on presenting your experience, accomplishments, 
-              transferable skills, and qualifications in a polished format. your resume will be
-              structured for readability and designed with applicant tracking systems (ATS) in mind."
+              quote={t(
+                '"Present your experience with confidence and professionalism."',
+              )}
+              title={t("Professional Resume Development")}
+              description={t(
+                "Take your resume to the next level with a professionally developed resume tailored to your career goals. We focus on presenting your experience, accomplishments, transferable skills, and qualifications in a polished format. your resume will be structured for readability and designed with applicant tracking systems (ATS) in mind.",
+              )}
             />
             <ServiceCard
-              time="75 min"
+              time={t("75 min")}
               price="$60"
               svg={
                 <svg
@@ -770,14 +789,16 @@ export default function LandingPage() {
                   ></path>
                 </svg>
               }
-              quote='"Make a strong first impression with a complete application package."'
-              title="Professional Resume & Cover Letter"
-              description="Get a professionally written resume and a customized cover letter designed to complement
-              your career goals. This service helps you communicate your qualifications, highlight
-              relevant experience, and introduce yourself to potential employers with confidence."
+              quote={t(
+                '"Make a strong first impression with a complete application package."',
+              )}
+              title={t("Professional Resume & Cover Letter")}
+              description={t(
+                "Get a professionally written resume and a customized cover letter designed to complement your career goals. This service helps you communicate your qualifications, highlight relevant experience, and introduce yourself to potential employers with confidence.",
+              )}
             />
             <ServiceCard
-              time="45 min"
+              time={t("45 min")}
               price="$20"
               svg={
                 <svg
@@ -820,16 +841,16 @@ export default function LandingPage() {
                   </g>
                 </svg>
               }
-              quote='"Keep your resume current, polished, and ready for new opportunities."'
-              title="Resume Updated & Revision"
-              description="Already have a resume? We can help refresh and improve it by
-              incorporating recent employment, new skills, certifications, accomplishments,
-              and updated contact information. We will also review formatting,
-              organization, and wording to ensure your resume presents your 
-              qualifications professionally."
+              quote={t(
+                '"Keep your resume current, polished, and ready for new opportunities."',
+              )}
+              title={t("Resume Updated & Revision")}
+              description={t(
+                "Already have a resume? We can help refresh and improve it by incorporating recent employment, new skills, certifications, accomplishments, and updated contact information. We will also review formatting, organization, and wording to ensure your resume presents your qualifications professionally.",
+              )}
             />
             <ServiceCard
-              time="45 min"
+              time={t("45 min")}
               price="$35"
               svg={
                 <svg
@@ -847,16 +868,16 @@ export default function LandingPage() {
                   />
                 </svg>
               }
-              quote='"Find opportunities that align with your skills and career goals."'
-              title="Personalized Job Search Assistance"
-              description="Receive personalized guidance to help you navigate the job
-              search process. We will discuss your employment goals, identify suitable
-              job opportunities, explore job search platforms, and review strategies
-              for submitting applications and following up with employers. Leave with
-              practical next steps to move your job search forward."
+              quote={t(
+                '"Find opportunities that align with your skills and career goals."',
+              )}
+              title={t("Personalized Job Search Assistance")}
+              description={t(
+                "Receive personalized guidance to help you navigate the job search process. We will discuss your employment goals, identify suitable job opportunities, explore job search platforms, and review strategies for submitting applications and following up with employers. Leave with practical next steps to move your job search forward.",
+              )}
             />
             <ServiceCard
-              time="60 min"
+              time={t("60 min")}
               price="$45"
               svg={
                 <svg
@@ -874,18 +895,15 @@ export default function LandingPage() {
                   ></path>
                 </svg>
               }
-              quote='"Prepare with confidence. Interview with purpose."'
-              title="Interview Preparation & Practice"
-              description="Get ready to make a positive impression during
-              your next job interview. This session includes guidance on
-              common interview questions, professional communication,
-              answering behavioral questions, presenting, your strengths,
-              and interview etiquette. Practice your responses and receive
-              feedback to help you feel more prepared and confident."
+              quote={t('"Prepare with confidence. Interview with purpose."')}
+              title={t("Interview Preparation & Practice")}
+              description={t(
+                "Get ready to make a positive impression during your next job interview. This session includes guidance on common interview questions, professional communication, answering behavioral questions, presenting, your strengths, and interview etiquette. Practice your responses and receive feedback to help you feel more prepared and confident.",
+              )}
             />
             <ServiceCard
               className="item-seven"
-              time="60 min"
+              time={t("60 min")}
               price="$50"
               svg={
                 <svg
@@ -907,31 +925,34 @@ export default function LandingPage() {
                   ></path>
                 </svg>
               }
-              quote='"Turn your career goals into a plan of action."'
-              title="Career Coaching & Guidance"
-              description="Explore your career interests, identify your
-              strengths, and develop a plan to move toward your professional
-              goals. This personalized session helps you evaluate career options,
-              recognize transferable skills, identify areas for growth, and 
-              establish realistic employment or career advancement goals."
+              quote={t('"Turn your career goals into a plan of action."')}
+              title={t("Career Coaching & Guidance")}
+              description={t(
+                "Explore your career interests, identify your strengths, and develop a plan to move toward your professional goals. This personalized session helps you evaluate career options, recognize transferable skills, identify areas for growth, and establish realistic employment or career advancement goals.",
+              )}
             />
           </div>
         </div>
       </section>
-      <section className="packages-section">
+      <section className="packages-section" id="packages">
         <div className="section-heading-container packages-heading">
-          <span className="mission-span">All-In-One Bundles</span>
-          <h2 className="section-heading">Comprehensive Career Packages</h2>
+          <span className="mission-span">{t("All-In-One Bundles")}</span>
+          <h2 className="section-heading">
+            {t("Comprehensive Career Packages")}
+          </h2>
           <p className="section-subheading txt-center">
-            Curated multi-session bundles designed to provide total readiness,
-            comprehensive collateral, and
-            <br /> high-impact momentum.
+            {t(
+              "Curated multi-session bundles designed to provide total readiness, comprehensive collateral, and",
+            )}{" "}
+            <br />
+            {t("high-impact momentum.")}
           </p>
         </div>
         <div className="packages-content">
           <PackageCard
             className="item-one"
-            tab="Foundation Bundle"
+            includedLabel={t("What's Included")}
+            tab={t("Foundation Bundle")}
             svg={
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -948,24 +969,28 @@ export default function LandingPage() {
                 />
               </svg>
             }
-            quote='"Everything you need to take your next step toward employment. Start strong and stay prepared."'
-            title="Complete Career Package"
-            description="Get prepared for your next employment opportunity with ourcomprehensive Job Ready Package.
-            This service combines essential career tools and personalized guidance to help you present yourself
-            professionally and approach your job search with confidence."
+            quote={t(
+              '"Everything you need to take your next step toward employment. Start strong and stay prepared."',
+            )}
+            title={t("Complete Career Package")}
+            description={t(
+              "Get prepared for your next employment opportunity with ourcomprehensive Job Ready Package. This service combines essential career tools and personalized guidance to help you present yourself professionally and approach your job search with confidence.",
+            )}
             listItems={[
-              "Professional Resume Development",
-              "Customized Cover Letter",
-              "Resume Consultation",
-              "Personalized Career Coaching",
+              t("Professional Resume Development"),
+              t("Customized Cover Letter"),
+              t("Resume Consultation"),
+              t("Personalized Career Coaching"),
             ]}
-            footerHeading="Ideal For:"
-            footerText="Individuals entering the workforce, returning
-            to employment, or preparing for a new career opportunity."
+            footerHeading={t("Ideal For:")}
+            footerText={t(
+              "Individuals entering the workforce, returning to employment, or preparing for a new career opportunity.",
+            )}
           />
           <PackageCard
             className="item-two"
-            tab="Most Popular"
+            includedLabel={t("What's Included")}
+            tab={t("Most Popular")}
             svg={
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -982,20 +1007,23 @@ export default function LandingPage() {
                 />
               </svg>
             }
-            quote='"Strengthen your application, prepare for interviews, and move forward with confidence."'
-            title="Career Boost Package"
-            description="Take your job search to the next level with our Career Boost Package. Designed for 
-            individuals who are actively seeking employment or looking to advance their careers, this
-            package provides professional application materials and practical job search preparation."
+            quote={t(
+              '"Strengthen your application, prepare for interviews, and move forward with confidence."',
+            )}
+            title={t("Career Boost Package")}
+            description={t(
+              "Take your job search to the next level with our Career Boost Package. Designed for individuals who are actively seeking employment or looking to advance their careers, this package provides professional application materials and practical job search preparation.",
+            )}
             listItems={[
-              "Professional Resume Development",
-              "Customized Cover Letter",
-              "Interview preparation",
-              "Personalized Job Search Action Plan",
+              t("Professional Resume Development"),
+              t("Customized Cover Letter"),
+              t("Interview preparation"),
+              t("Personalized Job Search Action Plan"),
             ]}
-            footerHeading="Key Takeaway:"
-            footerText="Walk away with the tools, preparation, and 
-            direction needed to pursue your next employment opportunity."
+            footerHeading={t("Key Takeaway:")}
+            footerText={t(
+              "Walk away with the tools, preparation, and direction needed to pursue your next employment opportunity.",
+            )}
           />
         </div>
         <div className="payments-container">
@@ -1016,14 +1044,15 @@ export default function LandingPage() {
                   stroke-width="0.5"
                 ></path>
               </svg>
-              <span className="mission-span">Payment Options</span>
+              <span className="mission-span">{t("Payment Options")}</span>
             </div>
             <h2 className="section-heading">
-              Convenient & Secure Payment Methods
+              {t("Convenient & Secure Payment Methods")}
             </h2>
             <p className="section-subheading">
-              We accept direct digital payment methods to make your experience
-              seamless and secure.
+              {t(
+                "We accept direct digital payment methods to make your experience seamless and secure.",
+              )}
             </p>
           </div>
           <div className="payment-cards-grid">
@@ -1047,7 +1076,7 @@ export default function LandingPage() {
                 </svg>
               }
               title="Zelle"
-              description="Send payment via Zelle"
+              description={t("Send payment via Zelle")}
               text="321-424-0017"
             />
             <PaymentCard
@@ -1073,7 +1102,7 @@ export default function LandingPage() {
                 </svg>
               }
               title="Apple Pay"
-              description="Quick pay via Apple Pay"
+              description={t("Quick pay via Apple Pay")}
               text="321-424-0017"
             />
             <PaymentCard
@@ -1096,7 +1125,7 @@ export default function LandingPage() {
                 </svg>
               }
               title="Cash App"
-              description="Pay directly via Cash App"
+              description={t("Pay directly via Cash App")}
               text="$NelixsaColon"
             />
           </div>
@@ -1117,18 +1146,21 @@ export default function LandingPage() {
             </svg>
 
             <label htmlFor="label" className="payment-label">
-              Payment is due upon booking confirmation or service agreement.
+              {t(
+                "Payment is due upon booking confirmation or service agreement.",
+              )}
             </label>
           </div>
         </div>
       </section>
-      <section className="connections-section">
+      <section className="connections-section" id="contact">
         <div className="connections-heading-wrapper">
-          <span className="mission-span">Get In Touch</span>
-          <h2 className="section-heading">Our Connections</h2>
+          <span className="mission-span">{t("Get In Touch")}</span>
+          <h2 className="section-heading">{t("Our Connections")}</h2>
           <p className="section-subheading">
-            Take your next step today. Reach out directly or submit your inquiry
-            to schedule a consultation.
+            {t(
+              "Take your next step today. Reach out directly or submit your inquiry to schedule a consultation.",
+            )}
           </p>
         </div>
         <div className="connections-content">
@@ -1153,10 +1185,10 @@ export default function LandingPage() {
                 <div className="communication-card-heading-text">
                   <h4 className="communication-card-heading">
                     {" "}
-                    Direct Communication
+                    {t("Direct Communication")}
                   </h4>
                   <p className="communication-card-sub">
-                    Nelixsa Colon, Career Consultant
+                    {t("Nelixsa Colon, Career Consultant")}
                   </p>
                 </div>
               </div>
@@ -1178,9 +1210,11 @@ export default function LandingPage() {
                   </svg>
 
                   <div className="communication-item-text">
-                    <p className="communication-item-text-line">Direct Phone</p>
+                    <p className="communication-item-text-line">
+                      {t("Direct Phone")}
+                    </p>
                     <p className="communication-item-text-line-secondary">
-                      Phone: 321-424-0017
+                      {t("Phone: 321-424-0017")}
                     </p>
                   </div>
                 </div>
@@ -1202,7 +1236,7 @@ export default function LandingPage() {
 
                   <div className="communication-item-text">
                     <p className="communication-item-text-line">
-                      Offical Email
+                      {t("Offical Email")}
                     </p>
                     <p className="communication-item-text-line-secondary">
                       Nextstepcolon@gmail.com
@@ -1254,7 +1288,9 @@ export default function LandingPage() {
                   </svg>
 
                   <div className="communication-item-text">
-                    <p className="communication-item-text-line">Linktree Hub</p>
+                    <p className="communication-item-text-line">
+                      {t("Linktree Hub")}
+                    </p>
                     <p className="communication-item-text-line-secondary">
                       linktr.ee/nextstepcolon
                     </p>
@@ -1280,11 +1316,12 @@ export default function LandingPage() {
 
               <div className="connections-label-text">
                 <p className="connections-label-text-line">
-                  Flexible Consultations
+                  {t("Flexible Consultations")}
                 </p>
                 <p className="connections-label-text-line-secondary">
-                  Virtual & structured appointments available to accommodate
-                  your work hours.
+                  {t(
+                    "Virtual & structured appointments available to accommodate your work hours.",
+                  )}
                 </p>
               </div>
             </div>
@@ -1296,23 +1333,23 @@ export default function LandingPage() {
                   htmlFor="consultation-form"
                   className="consultation-label-one"
                 >
-                  Online Intake & Booking
+                  {t("Online Intake & Booking")}
                 </label>
                 <label
                   htmlFor="consultation-form"
                   className="consultaion-label-two"
                 >
-                  Confidential & Secure
+                  {t("Confidential & Secure")}
                 </label>
               </div>
               <div className="consultation-card-text">
                 <h4 className="consultation-card-heading">
-                  Start with Our Consultation Form
+                  {t("Start with Our Consultation Form")}
                 </h4>
                 <p className="consultation-card-description">
-                  Ready to take your next career step? Complete our quick Google
-                  Form intake questionnaire to share your goals and schedule
-                  your personalized consultation.
+                  {t(
+                    "Ready to take your next career step? Complete our quick Google Form intake questionnaire to share your goals and schedule your personalized consultation.",
+                  )}
                 </p>
               </div>
               <a
@@ -1321,16 +1358,16 @@ export default function LandingPage() {
                 rel="noopener noreferrer"
                 className="consultation-card-button"
               >
-                Book a Consultation
+                {t("Book a Consultation")}
               </a>
               <label htmlFor="consultation-form" className="label-small">
-                Opens securely via Google Forms in a new tab.
+                {t("Opens securely via Google Forms in a new tab.")}
               </label>
             </div>
           </div>
         </div>
       </section>
-      <Footer />
+      <Footer t={t} />
     </div>
   );
 }

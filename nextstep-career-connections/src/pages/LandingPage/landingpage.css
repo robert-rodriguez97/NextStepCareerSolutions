@@ -30,6 +30,51 @@ img {
   border-radius: 4px;
 }
 
+.navbar-container .navbar > .container-fluid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 12px;
+}
+
+.navbar-container .navbar-brand {
+  white-space: normal;
+  margin-right: 0;
+  font-size: clamp(0.9rem, 2vw, 1.25rem);
+}
+
+.language-toggle {
+  border: 1px solid #00382e;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #00382e;
+  padding: 6px 12px;
+  font-weight: bold;
+}
+
+.language-toggle:hover {
+  background-color: #00382e;
+  color: #fff;
+}
+
+.language-toggle:focus-visible {
+  outline: 3px solid #f09700;
+  outline-offset: 3px;
+}
+
+.navbar-container .navbar-toggler {
+  justify-self: end;
+}
+
+.navbar-container .navbar-collapse {
+  justify-content: end;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-container .navbar-collapse {
+    grid-column: 1 / -1;
+  }
+}
+
 /* Hero Section */
 .hero-container {
   display: flex;
@@ -121,6 +166,11 @@ h1 {
   cursor: pointer;
   font-size: 16px;
   font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.hero-btn-primary:hover {
+  background-color: #ffa303;
 }
 
 .hero-btn-secondary {
@@ -132,6 +182,10 @@ h1 {
   cursor: pointer;
   font-size: 16px;
   font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+.hero-btn-secondary:hover {
+  background-color: #015748;
 }
 
 .hero-img {

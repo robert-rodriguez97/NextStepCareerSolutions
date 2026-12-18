@@ -1,4 +1,4 @@
-export function Footer() {
+export function Footer({ t }) {
   return (
     <footer className="footer-section">
       <div className="footer-container-one">
@@ -19,17 +19,13 @@ export function Footer() {
           </svg>
           <div className="footer-heading-one-text">
             <h5 className="footer-heading-one">Next Step</h5>
-            <p className="footer-small-heading-one">Career Solutions</p>
+            <p className="footer-small-heading-one">{t("Career Solutions")}</p>
           </div>
         </div>
-        <p className="footer-container-one-paragraph">
-          Empowering professionals and job seekers through bilingual career
-          coaching, tailored resume development, and strategic interview
-          preparation. Bridging talent with modern career opportunities.
-        </p>
+        <p className="footer-container-one-paragraph">{t("Empowering professionals and job seekers through bilingual career coaching, tailored resume development, and strategic interview preparation. Bridging talent with modern career opportunities.")}</p>
       </div>
       <div className="footer-container-two">
-        <h5 className="footer-container-two-heading">Direct Contact</h5>
+        <h5 className="footer-container-two-heading">{t("Direct Contact")}</h5>
         <div className="footer-container-two-listitems">
           <ul>
             <li className="footer-listitem-one">
