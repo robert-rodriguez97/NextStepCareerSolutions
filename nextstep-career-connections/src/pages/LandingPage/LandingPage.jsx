@@ -30,7 +30,7 @@ export default function LandingPage() {
       <div className="hero-container">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
+          animate={{ opacity: 1, y: 0 }} // Starts animation when mounted
           transition={{ duration: 0.8 }}
           className="hero-text-content"
         >
@@ -236,7 +236,13 @@ export default function LandingPage() {
         </div>
       </motion.section>
       <section className="about-section" id="about">
-        <div className="about-heading-container">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          transition={{ duration: 0.8, delay: 0.4 }}
+          whileInView={{ opacity: 1, y: 0 }} // fades in and slides up when scrolled into view
+          viewport={{ once: true, amount: 1 }}
+          className="about-heading-container"
+        >
           <div className="about-heading-left">
             <div className="span-wrapper">
               <svg
@@ -316,8 +322,14 @@ export default function LandingPage() {
               {t('"Your goals. Your potential. Your next opportunity."')}
             </blockquote>
           </div>
-        </div>
-        <div className="about-content">
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.7 }}
+          transition={{ duration: 0.7 }}
+          className="about-content"
+        >
           <div className="about-content-left">
             <div className="about-content-left-heading">
               <svg
@@ -668,7 +680,7 @@ export default function LandingPage() {
               </blockquote>
             </div>
           </div>
-        </div>
+        </motion.div>
       </section>
       <section className="services-section" id="services">
         <div className="section-heading-container">
