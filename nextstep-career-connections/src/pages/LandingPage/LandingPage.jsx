@@ -238,7 +238,7 @@ export default function LandingPage() {
       <section className="about-section" id="about">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
-          transition={{ duration: 0.8, delay: 0.4 }}
+          transition={{ duration: 0.8 }}
           whileInView={{ opacity: 1, y: 0 }} // fades in and slides up when scrolled into view
           viewport={{ once: true }}
           className="about-heading-container"
