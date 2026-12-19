@@ -240,7 +240,7 @@ export default function LandingPage() {
           initial={{ opacity: 0, y: 20 }}
           transition={{ duration: 0.8, delay: 0.4 }}
           whileInView={{ opacity: 1, y: 0 }} // fades in and slides up when scrolled into view
-          viewport={{ once: true, amount: 1 }}
+          viewport={{ once: true }}
           className="about-heading-container"
         >
           <div className="about-heading-left">
@@ -326,7 +326,7 @@ export default function LandingPage() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.7 }}
+          viewport={{ once: true, amount: "some" }}
           transition={{ duration: 0.7 }}
           className="about-content"
         >
