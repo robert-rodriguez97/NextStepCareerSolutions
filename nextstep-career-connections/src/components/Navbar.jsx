@@ -1,11 +1,16 @@
 import { Container, Nav, Navbar as BootstrapNavbar } from "react-bootstrap";
+import logo from "../assets/NextStep_Career_Connections_logo.png";
 
 export default function Navbar({ language, onToggleLanguage, t }) {
   return (
     <BootstrapNavbar expand="lg" bg="light" variant="light">
       <Container fluid>
         <BootstrapNavbar.Brand href="/">
-          NextStep Career Connections
+          <img
+            src={logo}
+            alt="NextStep Career Connections"
+            className="navbar-logo"
+          />
         </BootstrapNavbar.Brand>
         <button
           type="button"
