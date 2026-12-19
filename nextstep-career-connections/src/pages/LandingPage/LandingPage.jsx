@@ -54,12 +54,12 @@ export default function LandingPage() {
             </p>
           </div>
           <div className="hero-btns-container">
-            <button className="hero-btn-primary" href="#services">
+            <a className="hero-btn-primary" href="#services">
               {t("Explore Services")}
-            </button>
-            <button className="hero-btn-secondary" href="#contact">
+            </a>
+            <a className="hero-btn-secondary" href="#contact">
               {t("Contact Us")}
-            </button>
+            </a>
           </div>
           <div className="hero-label-large">
             <div className="hero-label-block">
