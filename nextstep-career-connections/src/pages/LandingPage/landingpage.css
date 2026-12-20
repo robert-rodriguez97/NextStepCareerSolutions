@@ -1307,9 +1307,9 @@ h4 {
     flex-wrap: wrap;
   }
 
-  .hero-btns-container > * {
+  /* .hero-btns-container > * {
     flex: 1 1 160px;
-  }
+  } */
 
   .service-card-grid {
     grid-template-columns: minmax(0, 1fr);
