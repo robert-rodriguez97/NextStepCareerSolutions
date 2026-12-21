@@ -240,7 +240,7 @@ export default function LandingPage() {
           initial={{ opacity: 0, y: 20 }}
           transition={{ duration: 0.8 }}
           whileInView={{ opacity: 1, y: 0 }} // fades in and slides up when scrolled into view
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: "some" }}
           className="about-heading-container"
         >
           <div className="about-heading-left">
@@ -327,7 +327,7 @@ export default function LandingPage() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: "some" }}
-          transition={{ duration: 0.7 }}
+          transition={{ duration: 0.5 }}
           className="about-content"
         >
           <div className="about-content-left">
@@ -683,7 +683,13 @@ export default function LandingPage() {
         </motion.div>
       </section>
       <section className="services-section" id="services">
-        <div className="section-heading-container">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          transition={{ duration: 0.8 }}
+          whileInView={{ opacity: 1, y: 0 }} // fades in and slides up when scrolled into view
+          viewport={{ once: true, amount: 0.5 }}
+          className="section-heading-container"
+        >
           <div className="span-wrapper">
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -715,9 +721,15 @@ export default function LandingPage() {
             <br />
             {t("career aspirations.")}
           </p>
-        </div>
+        </motion.div>
         <div className="services-content">
-          <div className="service-card-grid">
+          <motion.div
+            className="service-card-grid"
+            initial={{ opacity: 0, y: 20 }}
+            transition={{ duration: 0.8 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.1 }}
+          >
             <ServiceCard
               time={t("45 min")}
               price="$35"
@@ -961,13 +973,19 @@ export default function LandingPage() {
                 "Explore your career interests, identify your strengths, and develop a plan to move toward your professional goals. This personalized session helps you evaluate career options, recognize transferable skills, identify areas for growth, and establish realistic employment or career advancement goals.",
               )}
             />
-          </div>
+          </motion.div>
         </div>
       </section>
       <section className="packages-section" id="packages">
-        <div className="section-heading-container packages-heading">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          transition={{ duration: 0.8 }}
+          whileInView={{ opacity: 1, y: 0 }} // fades in and slides up when scrolled into view
+          viewport={{ once: true, amount: 0.5 }}
+          className="section-heading-container packages-heading"
+        >
           <span className="mission-span">{t("All-In-One Bundles")}</span>
-          <h2 className="section-heading">
+          <h2 className="section-heading m-center">
             {t("Comprehensive Career Packages")}
           </h2>
           <p className="section-subheading txt-center">
@@ -977,8 +995,14 @@ export default function LandingPage() {
             <br />
             {t("high-impact momentum.")}
           </p>
-        </div>
-        <div className="packages-content">
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          transition={{ duration: 0.8 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: "some" }}
+          className="packages-content"
+        >
           <PackageCard
             className="item-one"
             includedLabel={t("What's Included")}
@@ -1055,7 +1079,7 @@ export default function LandingPage() {
               "Walk away with the tools, preparation, and direction needed to pursue your next employment opportunity.",
             )}
           />
-        </div>
+        </motion.div>
         <div className="payments-container">
           <div className="payments-heading">
             <div className="span-container">
@@ -1184,7 +1208,13 @@ export default function LandingPage() {
         </div>
       </section>
       <section className="connections-section" id="contact">
-        <div className="connections-heading-wrapper">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          transition={{ duration: 0.8 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.5 }}
+          className="connections-heading-wrapper"
+        >
           <span className="mission-span">{t("Get In Touch")}</span>
           <h2 className="section-heading">{t("Our Connections")}</h2>
           <p className="section-subheading">
@@ -1192,8 +1222,14 @@ export default function LandingPage() {
               "Take your next step today. Reach out directly or submit your inquiry to schedule a consultation.",
             )}
           </p>
-        </div>
-        <div className="connections-content">
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          transition={{ duration: 0.8 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: "some" }}
+          className="connections-content"
+        >
           <div className="connections-container-one">
             <div className="communication-card">
               <div className="communication-card-heading-container">
@@ -1395,7 +1431,7 @@ export default function LandingPage() {
               </label>
             </div>
           </div>
-        </div>
+        </motion.div>
       </section>
       <Footer t={t} />
     </div>
