@@ -774,6 +774,24 @@ h4 {
   color: #fff;
 }
 
+.book-now {
+  display: inline-block;
+  text-align: center;
+  margin-top: 20px;
+  background-color: #f09700;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  font-size: 20px;
+}
+
+.book-now:hover {
+  background-color: #d87c00;
+}
+
 /* Payments Section */
 .payments-container {
   display: flex;

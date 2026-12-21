@@ -1,3 +1,5 @@
+import BookNow from "./BookNow";
+
 function PackageCard({
   className,
   tab,
@@ -49,10 +51,11 @@ function PackageCard({
             ))}
         </ul>
       </div>
-      <footer className="service-card-footer-container">
+      <div className="service-card-footer-container">
         <h5 className="service-card-footer-heading">{footerHeading}</h5>
         <p className="service-card-footer-text">{footerText}</p>
-      </footer>
+      </div>
+      <BookNow />
     </div>
   );
 }
