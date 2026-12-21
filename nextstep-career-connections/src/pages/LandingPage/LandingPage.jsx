@@ -1032,9 +1032,9 @@ export default function LandingPage() {
             )}
             listItems={[
               t("Professional Resume Development"),
-              t("Customized Cover Letter"),
-              t("Resume Consultation"),
-              t("Personalized Career Coaching"),
+              t("Professional Resume & Cover Letter"),
+              t("Professional Resume Development"),
+              t("Career Coaching & Guidance"),
             ]}
             footerHeading={t("Ideal For:")}
             footerText={t(
@@ -1070,9 +1070,9 @@ export default function LandingPage() {
             )}
             listItems={[
               t("Professional Resume Development"),
-              t("Customized Cover Letter"),
-              t("Interview preparation"),
-              t("Personalized Job Search Action Plan"),
+              t("Professional Resume & Cover Letter"),
+              t("Interview Preparation & Practice"),
+              t("Personalized Job Search Assistance"),
             ]}
             footerHeading={t("Key Takeaway:")}
             footerText={t(
