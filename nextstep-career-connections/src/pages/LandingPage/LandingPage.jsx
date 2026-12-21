@@ -37,7 +37,7 @@ export default function LandingPage() {
           <label className="hero-label">
             {" "}
             <div className="label-circle"></div>
-            {t("Vanguard Career Guidance")}
+            {t("Professional Career Guidance")}
           </label>
 
           <div className="heading-main">
@@ -49,7 +49,7 @@ export default function LandingPage() {
           <div className="hero-paragraph-container">
             <p className="hero-paragraph">
               {t(
-                "We provide professional career development and employment support services desighned to help individuals improve their professional imagem, strengthen their job applications, and navigate the job search process with confidence. Our services focus on creating professional resumes, developing effective cover letters, updating existing resumes and providing job search assitance tailored to each client's career goals.",
+                "We provide professional career development and employment support services designed to help individuals improve their professional image, strengthen their job applications, and navigate the job search process with confidence. Our services focus on creating professional resumes, developing effective cover letters, updating existing resumes and providing job search assistance tailored to each client's career goals.",
               )}
             </p>
           </div>
@@ -165,12 +165,12 @@ export default function LandingPage() {
           <div className="mission-block-one">
             <p className="mission-paragraph-bold">
               {t(
-                "At NextStep Career Solutions, we believe everyone deserves the opportunity to build a successful and fulfilling career. Our mission is to empower individuals by providing personalized employment support, career guidance, and resources that help them move forward with confidence.",
+                "At NextStep Career Connections, we believe everyone deserves the opportunity to build a successful and fulfilling career. Our mission is to empower individuals by providing personalized employment support, career guidance, and resources that help them move forward with confidence.",
               )}
             </p>
             <p className="mission-paragraph-light">
               {t(
-                "We offer practical, career-focused services designed to help individuals navigate the job market, strengthen their professional skills, and pursue new employment opportunites. Whether you are entering the workforce, looking for a career change, returning to employment, or seeking opportunites for professional growth, we are here to help you take your next step.",
+                "We offer practical, career-focused services designed to help individuals navigate the job market, strengthen their professional skills, and pursue new employment opportunities. Whether you are entering the workforce, looking for a career change, returning to employment, or seeking opportunities for professional growth, we are here to help you take your next step.",
               )}
             </p>
             <div className="mission-statement-container">
@@ -360,7 +360,7 @@ export default function LandingPage() {
             <div className="about-content-left-paragraph">
               <p>
                 {t(
-                  "With professional experiecnce in employment services and workforce development, I am passionate about helping individuals overcome employment barries and reach their career goals. My background includes resume development, job search assistance, interview preparation, career guidance, job readiness training, and connecting individuals with employment, education, and vocational training opportunities. I believe everyone deserves the opportunity to succeed. My approach combines practical employment knowledge, personalized support, and a genuine commitment to helping people succeed in their careers.",
+                  "With professional experience in employment services and workforce development, I am passionate about helping individuals overcome employment barriers and reach their career goals. My background includes resume development, job search assistance, interview preparation, career guidance, job readiness training, and connecting individuals with employment, education, and vocational training opportunities. I believe everyone deserves the opportunity to succeed. My approach combines practical employment knowledge, personalized support, and a genuine commitment to helping people succeed in their careers.",
                 )}
               </p>
             </div>
@@ -517,7 +517,7 @@ export default function LandingPage() {
                       </g>
                     </svg>
                     {t(
-                      "Experience assisting individulas with employment readiness, resume development, job applications, interview preparation, and career opportunities.",
+                      "Experience assisting individuals with employment readiness, resume development, job applications, interview preparation, and career opportunities.",
                     )}
                   </li>
                 </ul>
@@ -716,7 +716,7 @@ export default function LandingPage() {
           <h2 className="section-heading">{t("Services Offered")}</h2>
           <p className="section-subheading">
             {t(
-              "Comprehensive, career-focused sessions tailored to you individual history, industry targets, and",
+              "Comprehensive, career-focused sessions tailored to your individual history, industry targets, and",
             )}{" "}
             <br />
             {t("career aspirations.")}
@@ -787,7 +787,7 @@ export default function LandingPage() {
               )}
               title={t("Professional Resume Development")}
               description={t(
-                "Take your resume to the next level with a professionally developed resume tailored to your career goals. We focus on presenting your experience, accomplishments, transferable skills, and qualifications in a polished format. your resume will be structured for readability and designed with applicant tracking systems (ATS) in mind.",
+                "Take your resume to the next level with a professionally developed resume tailored to your career goals. We focus on presenting your experience, accomplishments, transferable skills, and qualifications in a polished format. Your resume will be structured for readability and designed with applicant tracking systems (ATS) in mind.",
               )}
             />
             <ServiceCard
@@ -886,7 +886,7 @@ export default function LandingPage() {
               quote={t(
                 '"Keep your resume current, polished, and ready for new opportunities."',
               )}
-              title={t("Resume Updated & Revision")}
+              title={t("Resume Update & Revision")}
               description={t(
                 "Already have a resume? We can help refresh and improve it by incorporating recent employment, new skills, certifications, accomplishments, and updated contact information. We will also review formatting, organization, and wording to ensure your resume presents your qualifications professionally.",
               )}
@@ -940,7 +940,7 @@ export default function LandingPage() {
               quote={t('"Prepare with confidence. Interview with purpose."')}
               title={t("Interview Preparation & Practice")}
               description={t(
-                "Get ready to make a positive impression during your next job interview. This session includes guidance on common interview questions, professional communication, answering behavioral questions, presenting, your strengths, and interview etiquette. Practice your responses and receive feedback to help you feel more prepared and confident.",
+                "Get ready to make a positive impression during your next job interview. This session includes guidance on common interview questions, professional communication, answering behavioral questions, presenting your strengths, and interview etiquette. Practice your responses and receive feedback to help you feel more prepared and confident.",
               )}
             />
             <ServiceCard
@@ -1028,7 +1028,7 @@ export default function LandingPage() {
             )}
             title={t("Complete Career Package")}
             description={t(
-              "Get prepared for your next employment opportunity with ourcomprehensive Job Ready Package. This service combines essential career tools and personalized guidance to help you present yourself professionally and approach your job search with confidence.",
+              "Get prepared for your next employment opportunity with our comprehensive Complete Career Package. This service combines essential career tools and personalized guidance to help you present yourself professionally and approach your job search with confidence.",
             )}
             listItems={[
               t("Professional Resume Development"),
@@ -1302,7 +1302,7 @@ export default function LandingPage() {
 
                   <div className="communication-item-text">
                     <p className="communication-item-text-line">
-                      {t("Offical Email")}
+                      {t("Official Email")}
                     </p>
                     <p className="communication-item-text-line-secondary">
                       Nextstepcolon@gmail.com

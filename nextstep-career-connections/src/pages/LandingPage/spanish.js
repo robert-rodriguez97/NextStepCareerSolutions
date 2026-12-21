@@ -3,10 +3,10 @@
 // The keys are the original English text, and the values are the corresponding Spanish translations.
 
 export const spanish = {
-  "Vanguard Career Guidance": "Orientación profesional de vanguardia",
+  "Professional Career Guidance": "Orientación profesional",
   "Your goals. Your potential. Your next opportunity.":
     "Tus metas. Tu potencial. Tu próxima oportunidad.",
-  "We provide professional career development and employment support services desighned to help individuals improve their professional imagem, strengthen their job applications, and navigate the job search process with confidence. Our services focus on creating professional resumes, developing effective cover letters, updating existing resumes and providing job search assitance tailored to each client's career goals.":
+  "We provide professional career development and employment support services designed to help individuals improve their professional image, strengthen their job applications, and navigate the job search process with confidence. Our services focus on creating professional resumes, developing effective cover letters, updating existing resumes and providing job search assistance tailored to each client's career goals.":
     "Ofrecemos servicios de desarrollo profesional y apoyo laboral para ayudarte a mejorar tu imagen profesional, fortalecer tus solicitudes de empleo y buscar trabajo con confianza. Creamos currículos profesionales y cartas de presentación eficaces, actualizamos currículos y ofrecemos asistencia en la búsqueda de empleo adaptada a tus metas profesionales.",
   "Explore Services": "Explorar servicios",
   "Contact Us": "Contáctanos",
@@ -17,9 +17,9 @@ export const spanish = {
   "Our Foundation & Purpose": "Nuestros principios y propósito",
   "Empowering Your Pathway to": "Impulsamos tu camino hacia",
   "Sustainable Success": "el éxito duradero",
-  "At NextStep Career Solutions, we believe everyone deserves the opportunity to build a successful and fulfilling career. Our mission is to empower individuals by providing personalized employment support, career guidance, and resources that help them move forward with confidence.":
-    "En NextStep Career Solutions, creemos que todas las personas merecen la oportunidad de construir una carrera exitosa y satisfactoria. Nuestra misión es brindar apoyo laboral personalizado, orientación profesional y recursos que te ayuden a avanzar con confianza.",
-  "We offer practical, career-focused services designed to help individuals navigate the job market, strengthen their professional skills, and pursue new employment opportunites. Whether you are entering the workforce, looking for a career change, returning to employment, or seeking opportunites for professional growth, we are here to help you take your next step.":
+  "At NextStep Career Connections, we believe everyone deserves the opportunity to build a successful and fulfilling career. Our mission is to empower individuals by providing personalized employment support, career guidance, and resources that help them move forward with confidence.":
+    "En NextStep Career Connections, creemos que todas las personas merecen la oportunidad de construir una carrera exitosa y satisfactoria. Nuestra misión es brindar apoyo laboral personalizado, orientación profesional y recursos que te ayuden a avanzar con confianza.",
+  "We offer practical, career-focused services designed to help individuals navigate the job market, strengthen their professional skills, and pursue new employment opportunities. Whether you are entering the workforce, looking for a career change, returning to employment, or seeking opportunities for professional growth, we are here to help you take your next step.":
     "Ofrecemos servicios prácticos enfocados en ayudarte a conocer el mercado laboral, fortalecer tus habilidades profesionales y buscar nuevas oportunidades de empleo. Ya sea que ingreses al mundo laboral, busques cambiar de carrera, regreses al trabajo o quieras crecer profesionalmente, estamos aquí para ayudarte a dar el siguiente paso.",
   "Mission Statement": "Nuestra misión",
   '"Our mission is to empower individuals to achieve their career goals by providing personalized support, practical resources, and expert guidance throughout their professional journey."':
@@ -44,7 +44,7 @@ export const spanish = {
   "Our Team": "Nuestro equipo",
   "Career Guidance Practitioner & Specialist":
     "Especialista en orientación profesional",
-  "With professional experiecnce in employment services and workforce development, I am passionate about helping individuals overcome employment barries and reach their career goals. My background includes resume development, job search assistance, interview preparation, career guidance, job readiness training, and connecting individuals with employment, education, and vocational training opportunities. I believe everyone deserves the opportunity to succeed. My approach combines practical employment knowledge, personalized support, and a genuine commitment to helping people succeed in their careers.":
+  "With professional experience in employment services and workforce development, I am passionate about helping individuals overcome employment barriers and reach their career goals. My background includes resume development, job search assistance, interview preparation, career guidance, job readiness training, and connecting individuals with employment, education, and vocational training opportunities. I believe everyone deserves the opportunity to succeed. My approach combines practical employment knowledge, personalized support, and a genuine commitment to helping people succeed in their careers.":
     "Con experiencia en servicios de empleo y desarrollo laboral, me apasiona ayudar a las personas a superar obstáculos y alcanzar sus metas profesionales. Mi experiencia incluye la elaboración de currículos, la asistencia en la búsqueda de empleo, la preparación para entrevistas, la orientación profesional, la capacitación para el empleo y la conexión con oportunidades laborales, educativas y de formación vocacional. Creo que todas las personas merecen la oportunidad de tener éxito. Mi enfoque combina conocimientos prácticos, apoyo personalizado y un compromiso genuino con el éxito profesional de cada persona.",
   "Professional Experience Includes:": "La experiencia profesional incluye:",
   "Employment Specialist at Samaritan Resource Center":
@@ -52,7 +52,7 @@ export const spanish = {
   "Housing Specialist experience": "Experiencia como especialista de vivienda",
   "Case management for children and families at Coalition for the Homeless":
     "Gestión de casos para niños y familias en Coalition for the Homeless",
-  "Experience assisting individulas with employment readiness, resume development, job applications, interview preparation, and career opportunities.":
+  "Experience assisting individuals with employment readiness, resume development, job applications, interview preparation, and career opportunities.":
     "Experiencia ayudando a personas a prepararse para el empleo, elaborar currículos, presentar solicitudes, prepararse para entrevistas y encontrar oportunidades profesionales.",
   "Areas of Expertise": "Áreas de especialización",
   "Resume writing and professional formatting":
@@ -70,7 +70,7 @@ export const spanish = {
     '"Todas las personas merecen la oportunidad de tener éxito. Nos enorgullece crear caminos hacia un crecimiento profesional estable."',
   "Targeted Solutions": "Soluciones personalizadas",
   "Services Offered": "Servicios ofrecidos",
-  "Comprehensive, career-focused sessions tailored to you individual history, industry targets, and":
+  "Comprehensive, career-focused sessions tailored to your individual history, industry targets, and":
     "Sesiones integrales adaptadas a tu trayectoria, sector",
   "career aspirations.": "y aspiraciones profesionales.",
   "45 min": "45 min",
@@ -84,7 +84,7 @@ export const spanish = {
   '"Present your experience with confidence and professionalism."':
     '"Presenta tu experiencia con confianza y profesionalismo."',
   "Professional Resume Development": "Elaboración profesional de currículos",
-  "Take your resume to the next level with a professionally developed resume tailored to your career goals. We focus on presenting your experience, accomplishments, transferable skills, and qualifications in a polished format. your resume will be structured for readability and designed with applicant tracking systems (ATS) in mind.":
+  "Take your resume to the next level with a professionally developed resume tailored to your career goals. We focus on presenting your experience, accomplishments, transferable skills, and qualifications in a polished format. Your resume will be structured for readability and designed with applicant tracking systems (ATS) in mind.":
     "Lleva tu currículo al siguiente nivel con un documento profesional adaptado a tus metas. Presentamos tu experiencia, logros, habilidades transferibles y cualificaciones en un formato cuidado y fácil de leer, diseñado teniendo en cuenta los sistemas de seguimiento de candidatos (ATS).",
   '"Make a strong first impression with a complete application package."':
     '"Causa una excelente primera impresión con una solicitud completa."',
@@ -94,7 +94,7 @@ export const spanish = {
     "Obtén un currículo redactado profesionalmente y una carta de presentación personalizada según tus metas. Este servicio te ayuda a comunicar tus cualificaciones, destacar tu experiencia relevante y presentarte con confianza ante posibles empleadores.",
   '"Keep your resume current, polished, and ready for new opportunities."':
     '"Mantén tu currículo actualizado, pulido y listo para nuevas oportunidades."',
-  "Resume Updated & Revision": "Actualización y revisión de currículos",
+  "Resume Update & Revision": "Actualización y revisión de currículos",
   "Already have a resume? We can help refresh and improve it by incorporating recent employment, new skills, certifications, accomplishments, and updated contact information. We will also review formatting, organization, and wording to ensure your resume presents your qualifications professionally.":
     "¿Ya tienes un currículo? Podemos actualizarlo y mejorarlo incorporando empleos recientes, nuevas habilidades, certificaciones, logros y datos de contacto. También revisaremos el formato, la organización y la redacción para presentar tus cualificaciones de manera profesional.",
   '"Find opportunities that align with your skills and career goals."':
@@ -106,7 +106,7 @@ export const spanish = {
   '"Prepare with confidence. Interview with purpose."':
     '"Prepárate con confianza. Asiste a tu entrevista con propósito."',
   "Interview Preparation & Practice": "Preparación y práctica para entrevistas",
-  "Get ready to make a positive impression during your next job interview. This session includes guidance on common interview questions, professional communication, answering behavioral questions, presenting, your strengths, and interview etiquette. Practice your responses and receive feedback to help you feel more prepared and confident.":
+  "Get ready to make a positive impression during your next job interview. This session includes guidance on common interview questions, professional communication, answering behavioral questions, presenting your strengths, and interview etiquette. Practice your responses and receive feedback to help you feel more prepared and confident.":
     "Prepárate para causar una buena impresión en tu próxima entrevista. Esta sesión incluye orientación sobre preguntas comunes y conductuales, comunicación profesional, presentación de tus fortalezas y etiqueta en entrevistas. Practica tus respuestas y recibe comentarios para sentirte con mayor preparación y confianza.",
   '"Turn your career goals into a plan of action."':
     '"Convierte tus metas profesionales en un plan de acción."',
@@ -123,8 +123,8 @@ export const spanish = {
   '"Everything you need to take your next step toward employment. Start strong and stay prepared."':
     '"Todo lo que necesitas para dar el siguiente paso hacia el empleo. Comienza con fuerza y mantente preparado."',
   "Complete Career Package": "Paquete profesional completo",
-  "Get prepared for your next employment opportunity with ourcomprehensive Job Ready Package. This service combines essential career tools and personalized guidance to help you present yourself professionally and approach your job search with confidence.":
-    "Prepárate para tu próxima oportunidad laboral con nuestro paquete integral de preparación para el empleo. Este servicio combina herramientas profesionales esenciales y orientación personalizada para ayudarte a presentarte y buscar empleo con confianza.",
+  "Get prepared for your next employment opportunity with our comprehensive Complete Career Package. This service combines essential career tools and personalized guidance to help you present yourself professionally and approach your job search with confidence.":
+    "Prepárate para tu próxima oportunidad laboral con nuestro Paquete Profesional Completo. Este servicio combina herramientas profesionales esenciales y orientación personalizada para ayudarte a presentarte de manera profesional y abordar tu búsqueda de empleo con confianza.",
   "Customized Cover Letter": "Carta de presentación personalizada",
   "Resume Consultation": "Consulta sobre tu currículo",
   "Personalized Career Coaching": "Asesoramiento profesional personalizado",
@@ -159,7 +159,7 @@ export const spanish = {
   "Nelixsa Colon, Career Consultant": "Nelixsa Colon, asesora profesional",
   "Direct Phone": "Teléfono directo",
   "Phone: 321-424-0017": "Teléfono: 321-424-0017",
-  "Offical Email": "Correo electrónico oficial",
+  "Official Email": "Correo electrónico oficial",
   "Linktree Hub": "Página de Linktree",
   "Flexible Consultations": "Consultas flexibles",
   "Virtual & structured appointments available to accommodate your work hours.":
