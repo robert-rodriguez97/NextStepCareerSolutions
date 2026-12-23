@@ -90,7 +90,10 @@ export default function LandingPage() {
           transition={{ duration: 0.8 }}
           className="hero-img"
         >
-          <img src="https://t3.ftcdn.net/jpg/02/08/75/34/360_F_208753444_wxbyQdNk3HptqXepy0bW32KUvqh1jZ7V.jpg" />
+          <img
+            src="https://t3.ftcdn.net/jpg/02/08/75/34/360_F_208753444_wxbyQdNk3HptqXepy0bW32KUvqh1jZ7V.jpg"
+            alt="Career development illustration"
+          />
         </motion.div>
       </div>
       <motion.section
@@ -1007,6 +1010,7 @@ export default function LandingPage() {
             className="item-one"
             includedLabel={t("What's Included")}
             tab={t("Foundation Bundle")}
+            price={t("$95")}
             svg={
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -1045,6 +1049,7 @@ export default function LandingPage() {
             className="item-two"
             includedLabel={t("What's Included")}
             tab={t("Most Popular")}
+            price={t("$125")}
             svg={
               <svg
                 xmlns="http://www.w3.org/2000/svg"

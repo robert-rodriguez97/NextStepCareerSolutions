@@ -7,6 +7,7 @@ function PackageCard({
   quote,
   title,
   description,
+  price,
   listItems,
   footerHeading,
   footerText,
@@ -15,7 +16,10 @@ function PackageCard({
   return (
     <div className={`package-card ${className}`}>
       <div className="package-card-items">
-        <span className="package-card-time">{tab}</span>
+        <div className="package-card-item-text-wrapper">
+          <span className="package-card-time">{tab}</span>
+          <span className="package-card-price">{price}</span>
+        </div>
         <div className="package-card-svg">{svg}</div>
       </div>
       <div className="package-card-heading">
@@ -55,7 +59,7 @@ function PackageCard({
         <h5 className="service-card-footer-heading">{footerHeading}</h5>
         <p className="service-card-footer-text">{footerText}</p>
       </div>
-      <BookNow />
+      <BookNow text="Book Now" />
     </div>
   );
 }

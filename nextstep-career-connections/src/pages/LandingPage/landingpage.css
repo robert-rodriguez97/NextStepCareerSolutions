@@ -626,6 +626,20 @@ ul {
   flex-direction: column;
 }
 
+.package-card-price {
+  padding: 6px 16px;
+  background-color: #001f27;
+  border-radius: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.package-card-item-text-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
 .txt-center {
   text-align: center;
 }
