@@ -809,6 +809,7 @@ h4 {
 
 .book-now:hover {
   background-color: #d87c00;
+  color: #fff;
 }
 
 /* Payments Section */
@@ -1064,6 +1065,7 @@ h4 {
 
 .consultation-card-button:hover {
   background-color: #d87c00;
+  color: #fff;
 }
 
 .label-small {
@@ -1110,8 +1112,19 @@ h4 {
   margin-right: 8px;
 }
 
-.footer-container-two-listitems li {
-  margin-bottom: 8px;
+.footer-container-two-listitems ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-container-two-listitems li,
+.footer-container-two-listitems li > a {
+  display: flex;
+  align-items: center;
+  min-width: 0;
 }
 
 .gold-link {
