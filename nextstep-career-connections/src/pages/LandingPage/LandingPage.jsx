@@ -3,6 +3,7 @@ import Navbar from "../../components/Navbar.jsx";
 import ServiceCard from "../../components/ServiceCard.jsx";
 import PackageCard from "../../components/PackageCard.jsx";
 import PaymentCard from "../../components/PaymentCard.jsx";
+import TestimonialCard from "../../components/TestimonialCard.jsx";
 import { Footer } from "../../components/Footer.jsx";
 import { spanish } from "./spanish.js";
 import { motion } from "motion/react";
@@ -1223,6 +1224,39 @@ export default function LandingPage() {
                 )}
               </label>
             </div>
+          </div>
+        </section>
+        <section className="testimonials-section" id="testimonials">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            transition={{ duration: 0.8 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            className="testimonials-heading-wrapper"
+          >
+            <span className="mission-span">{t("Testimonials")}</span>
+            <h2 className="section-heading">{t("Employment Success Stories")}</h2>
+          </motion.div>
+          <div className="testimonials-grid">
+            <TestimonialCard
+              title={t("From Challenges to a New Career")}
+              story={t("With determination and a willingness to embrace new opportunities, Natasha worked closely with the Employment Specialist to overcome employment barriers. Through personalized job leads, interview preparation, and professional attire assistance, she secured employment just six days after her initial meeting. Today, she works at the front desk of a resort hotel, building confidence, gaining experience, and looking forward to career advancement.")}
+              quote={t("“I am deeply grateful to Ms.Nelly for believing in me and helping me every step of the way.”")}
+            />
+            <TestimonialCard
+              title={t("A New Direction, A Stronger Future")}
+              story={t("After losing his employment as a professional truck driver, this client decided to pursue a new career in Information Technology. With guidance from the Employment Specialist, he secured full tuition assistance and successfully completed a six-week Network Security Technician program. When entry-level IT opportunities proved challenging, he reassessed his options and returned to his previous career path. With assistance reinstating his CDL, he secured a trucking position in Philadelphia, earning an average of $2,500–$2,800 per week.")}
+              takeaway={t("A powerful reminder that career paths can change, and persistence can open doors to new opportunities.")}
+            />
+            <TestimonialCard
+              title={t("Building Stability Through Employment")}
+              story={t("M.P. accepted an opportunity to join SRC's Community Care Cleaning Crew, working two hours daily while continuing to pursue additional employment opportunities. With ongoing employment guidance, an updated resume, and job leads, she remained committed to advancing her career. In December 2025, she successfully transitioned into a part-time position with The Salvation Army, with the potential for full-time employment.")}
+              takeaway={t("Her journey reflects how even a small employment opportunity can become the foundation for long-term professional growth.")}
+            />
+            <TestimonialCard
+              title={t("Turning Opportunities Into Lasting Change")}
+              story={t("Through personalized employment support, consistent follow-ups, and access to professional resources, clients are empowered to take meaningful steps toward financial independence and career advancement. From preparing resumes and connecting with employers to securing job opportunities and overcoming employment barriers, each success represents the impact of individualized career guidance and continued encouragement.")}
+            />
           </div>
         </section>
         <section className="connections-section" id="contact">
