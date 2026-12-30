@@ -14,8 +14,7 @@ img {
 }
 
 .main-container {
-  max-width: 1400px;
-  margin: 0 auto 0;
+  --content-max-width: 1440px;
 }
 
 .nav-link {
@@ -36,6 +35,8 @@ img {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   gap: 12px;
+  max-width: var(--content-max-width);
+  margin-inline: auto;
 }
 
 .navbar-container .navbar-brand {
@@ -96,7 +97,9 @@ img {
   justify-content: space-between;
   align-items: center;
   gap: 40px;
-  margin: 50px 0;
+  width: calc(100% - 40px);
+  max-width: var(--content-max-width);
+  margin: 50px auto;
 }
 
 .label-circle {
@@ -1228,10 +1231,6 @@ h4 {
 } */
 
 @media (max-width: 991.98px) {
-  .hero-container {
-    padding: 0 20px;
-  }
-
   .hero-text-content,
   .hero-img {
     min-width: 0;
@@ -1264,7 +1263,7 @@ h4 {
     flex-direction: column;
     align-items: stretch;
     gap: 28px;
-    margin: 32px 0;
+    margin: 32px auto;
   }
 
   .hero-img img {
@@ -1441,5 +1440,24 @@ h4 {
 
   .consultation-form-heading {
     flex-wrap: wrap;
+  }
+}
+
+.mission-section,
+.about-section,
+.services-section,
+.packages-section,
+.testimonials-section,
+.connections-section {
+  padding-inline: max(20px, (100% - var(--content-max-width)) / 2);
+}
+
+.footer-section {
+  padding-inline: max(40px, (100% - var(--content-max-width)) / 2);
+}
+
+@media (max-width: 767.98px) {
+  .footer-section {
+    padding-inline: 20px;
   }
 }
