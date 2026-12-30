@@ -33,7 +33,7 @@ img {
 
 .navbar-container .navbar > .container-fluid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 3fr) auto minmax(0, 1fr);
   gap: 12px;
   max-width: var(--content-max-width);
   margin-inline: auto;
