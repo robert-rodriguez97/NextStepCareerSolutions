@@ -338,7 +338,7 @@ h1 {
 
 .mission-paragraph-two {
   font-size: 20px;
-  color: #bdfeeb;
+  color: #fff;
   line-height: 1.5;
 }
 
@@ -724,7 +724,7 @@ ul {
 }
 .item-two .package-card-description,
 .item-two .package-card-quote {
-  color: #d5f5e9;
+  color: #fff;
 }
 
 .item-two h4,
