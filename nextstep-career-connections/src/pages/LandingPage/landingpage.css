@@ -33,7 +33,7 @@ img {
 
 .navbar-container .navbar > .container-fluid {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) auto auto;
   gap: 12px;
   max-width: var(--content-max-width);
   margin-inline: auto;
@@ -59,6 +59,7 @@ img {
 }
 
 .language-toggle {
+  min-width: 6rem;
   border: 1px solid #00382e;
   border-radius: 6px;
   background-color: #fff;
